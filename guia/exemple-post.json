@@ -1,0 +1,64 @@
+{
+ "slug": "2026-11-29_post_silenci-sense-cridar",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "verd",
+   "kicker": "IDEES D'AULA",
+   "title": "4 maneres de fer silenci sense cridar",
+   "subtitle": "Prova-les dilluns a primera hora.",
+   "avatar": "IMG_5178",
+   "avatar_h": 720,
+   "title_size": 100
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Senyals que ja coneixen",
+   "items": [
+    {
+     "title": "Crida i resposta",
+     "body": "Tu dius «Classe, classe!» i ells responen «Sí, sí!» amb la mateixa entonació. Canvia-la cada setmana i es converteix en un joc.",
+     "color": "vermell"
+    },
+    {
+     "title": "La mà enlaire",
+     "body": "Alces la mà en silenci. Qui la veu, l'alça i calla. L'aula s'apaga sola, com una onada.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Quan hi ha més soroll",
+   "items": [
+    {
+     "title": "Baixa la veu",
+     "num": "3",
+     "body": "En lloc d'alçar-la, parla més fluix. Per escoltar-te, han de callar. Funciona millor que qualsevol crit.",
+     "color": "verd"
+    },
+    {
+     "title": "Un so de senyal",
+     "num": "4",
+     "body": "Una campaneta, un pal de pluja o tres tocs de pandero. Pacteu-ne el significat i fes-lo servir sempre igual.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Menys veu, més rutina",
+   "lines": [
+    "La clau és la constància: el mateix senyal, cada dia.",
+    "Guarda't el post per dilluns.",
+    "Quin senyal fas servir tu? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 760
+  }
+ ]
+}

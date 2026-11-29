@@ -1,0 +1,23 @@
+{
+  "slug": "2026-11-29_post_freinet-dilluns",
+  "lang": "ca",
+  "carousel": [
+    {"type": "cover", "bg": "verd", "kicker": "PEDAGOGIA I REFERENTS",
+     "title": "Freinet,\nel dilluns",
+     "subtitle": "4 tècniques de fa gairebé 100 anys que encara funcionen.",
+     "avatar": "IMG_5179", "avatar_h": 740, "title_size": 120},
+    {"type": "tips", "bg": "crema", "title": "Donar veu als infants",
+     "items": [
+       {"title": "Text lliure", "body": "Escriuen sobre el que volen, quan tenen alguna cosa a dir. Un text es tria, es llegeix en veu alta i es millora entre tots.", "color": "vermell"},
+       {"title": "Diari mural", "body": "Un cartell amb tres columnes: Felicito, Critico, Proposo. Hi escriuen durant la setmana i es comenta a l'assemblea.", "color": "blau"}
+     ]},
+    {"type": "tips", "bg": "blau", "title": "Obrir l'aula al món",
+     "items": [
+       {"title": "Correspondència", "num": "3", "body": "Cartes amb una classe d'un altre poble. Avui també pot ser per correu o videotrucada, però la carta en paper encara emociona.", "color": "verd"},
+       {"title": "Diari de classe", "num": "4", "body": "Freinet imprimia els textos dels infants. Avui pot ser un diari en paper o un blog de classe escrit per ells.", "color": "vermell"}
+     ]},
+    {"type": "cta", "bg": "crema", "title": "Escriure per a algú de veritat",
+     "lines": ["El secret de Freinet: textos amb lectors reals.", "Guarda't el post i tria'n una per a aquesta setmana.", "Quina fas servir ja? Explica-m'ho als comentaris!"],
+     "avatar": "IMG_5102", "avatar_h": 670}
+  ]
+}

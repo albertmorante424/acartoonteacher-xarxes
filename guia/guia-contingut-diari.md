@@ -1,0 +1,36 @@
+# Contingut diari · @acartoonteacher (des del 29/11/2026)
+
+Cada dia es preparen dues peces:
+1. **Una publicació de 4 fotos** per a Instagram i TikTok (1080×1350, JPG) + text + hashtags. Es publica automàticament a Instagram.
+2. **Un reel/vídeo**: tema, portada (1080×1920), fitxa tècnica, guió amb temps, text de publicació i hashtags. L'usuari grava i envia només l'àudio; després es munta el vídeo final sincronitzat amb la seva veu. No es publica automàticament.
+
+## Rotació (calculada per data)
+Índex del dia = (dies des del 29/11/2026) mod 4.
+
+| Índex | Portada publicació | Idioma publicació | Portada vídeo | Idioma vídeo |
+|---|---|---|---|---|
+| 0 | Verd `#5C7C60` | Català | Crema `#F7F1E5` | Català |
+| 1 | Blau `#3B5875` | Català | Vermell `#C94A38` | Català |
+| 2 | Crema `#F7F1E5` | Català | Verd `#5C7C60` | Català |
+| 3 | Vermell `#C94A38` | Castellà | Blau `#3B5875` | Castellà |
+
+(Cada 3 peces en català, 1 en castellà.) Aquesta rotació mana per sobre de la regla antiga de color per pilar.
+
+## Normes
+- Anonimat: cap nom propi; només @acartoonteacher / "un mestre de primària".
+- Sistema visual i kit d'avatars: veure `guia/guia-carrusels-instagram.md`. Fons interiors: crema com a base, mai dos fons foscos seguits.
+- Estructura del carrusel de 4: portada · contingut · contingut · tancament amb crida a l'acció (sense "LLISCA →" a l'última). En castellà, "DESLIZA →".
+- Portada de vídeo: avatar sencer (cos complet), títol dins de la zona central 4:5.
+- Subtítols del vídeo: a baix, píndola blanca, Montserrat, paraula activa ressaltada.
+- Temes: alternar pilars (idees d'aula, pedagogia i referents, tecnologia educativa, comunitat/reflexió). No repetir temes de l'historial. No inventar anècdotes personals, dades ni cites; si se cita un autor o estudi, comprovar-ho.
+- Música: la posa l'usuari en publicar, des de la biblioteca de la plataforma.
+
+## Eines (al repositori)
+- `kit/cutout.py`: retalla el fons blanc dels avatars (`kit/avatars/IMG_*.jpeg`) → PNG.
+- `kit/render.py`: genera carrusel i portada a partir d'un JSON (exemples: `guia/exemple-post.json`, `guia/exemple-video.json`). Fonts a `kit/fonts/`.
+
+## Historial
+| Data | Publicació | Vídeo |
+|---|---|---|
+| 2026-11-29 | Verd · CA · 4 maneres de fer silenci sense cridar | Crema · CA · Pregunta a 3 abans que a mi |
+| 2026-11-29 | Verd · CA · Freinet, el dilluns: 4 tècniques (text lliure, diari mural, correspondència, diari de classe) · pendent de publicar | Crema · CA · 3 usos dels codis QR a l'aula |

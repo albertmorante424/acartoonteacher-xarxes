@@ -1,0 +1,49 @@
+# Guia de carrusels · @acartoonteacher
+
+Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
+
+> **Actualització 29/11/2026:** el color de portada i l'idioma ara segueixen la rotació diària de `guia/guia-contingut-diari.md` (verd → blau → crema → vermell; cada 3 en català, 1 en castellà). La taula per pilars queda com a referència per triar el tema.
+
+## Format
+- 1080×1350 px (4:5), exportat en JPG.
+- Anonimat: cap nom propi a les imatges ni al copy. Només @acartoonteacher.
+- Idioma: català (i castellà segons la rotació diària).
+
+## Color de la portada segons el pilar de contingut (referència)
+| Pilar | Portada |
+|---|---|
+| Pedagogia i referents (Dewey, Freinet, Tonucci, Malaguzzi…) | Vermell Teula `#C94A38` |
+| Idees pràctiques d'aula i projectes | Verd Mestre `#5C7C60` |
+| Tecnologia educativa | Blau Texà `#3B5875` |
+| Comunitat, presentació i reflexions personals | Crema `#F7F1E5` |
+
+## Fons de les diapositives interiors
+- El crema `#F7F1E5` és el fons base. S'alterna amb un o dos colors de la paleta.
+- Mai dos fons foscos (Teula, Verd o Blau) seguits.
+- La diapositiva amb més text va sempre sobre crema.
+- No fer servir mai blanc pur com a fons.
+
+## Sistema visual (fixe)
+- Vores carbó `#2B2B2B` gruixudes (8–10 px), ombres sòlides desplaçades sense difuminat, cantonades arrodonides.
+- Tipografies: Bowlby One per als títols, Montserrat 700–900 per al cos. Press Start 2P per a les etiquetes, només en posts amb temàtica de joc.
+- Elements fixos: comptador "n/total" a dalt a la dreta, "@acartoonteacher" a baix a l'esquerra i "LLISCA →" a baix a la dreta, excepte a l'última diapositiva.
+- Avatars (rubber hose): fons retallat i ombra sòlida carbó.
+
+## Kit d'avatars (`kit/avatars/`)
+- IMG_5078: mig cos saludant amb llibre vermell (imatge petita, 512 px: evitar-la en mides grans)
+- IMG_5091: dit amunt (pregunta / atenció)
+- IMG_5093: apuntant
+- IMG_5094: pensant
+- IMG_5100: cansat / frustrat (gota de suor)
+- IMG_5101: amb robot (tecnologia)
+- IMG_5102: polzes amunt amb estrelles
+- IMG_5176: eureka amb bombeta
+- IMG_5178: megàfon
+- IMG_5179: llibre i picant l'ullet
+
+## Historial
+- Presentació (Meet the Teacher): portada crema.
+- Learning by doing (Dewey): portada teula. Seqüència: Teula · Blau · Crema · Verd · Crema · Blau.
+- Micro-rutines de supervivència docent (28/10/2026): portada verda. Seqüència: Verd · Crema · Blau · Crema · Crema · Verd. Avatars: 5100, 5091, 5179, 5102, 5176, 5178.
+- 4 maneres de fer silenci sense cridar (29/11/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5178, 5102.
+- Freinet, el dilluns (29/11/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5179, 5102.
