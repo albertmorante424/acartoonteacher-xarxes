@@ -1,4 +1,4 @@
-"""Renderitzador de carrusels (1080x1350) i portades de vídeo (1080x1920) per a @acartoonteacher.
+"""Renderitzador de carrusels (1080x1350), portades de vídeo i stories (1080x1920) per a @acartoonteacher.
 Ús: python3 render.py spec.json carpeta_sortida
 """
 import json, os, sys
@@ -199,6 +199,49 @@ def video_cover(s, out):
     im.save(out, quality=95)
 
 
+def story(s, out, base_dir="."):
+    """Story vertical 1080x1920. Zona segura: el contingut entre y=280 i y=1560
+    (a dalt hi ha la barra de progrés i el perfil; a baix, el quadre de resposta)."""
+    W, H = 1080, 1920
+    im = background(W, H, s["bg"]); d = ImageDraw.Draw(im)
+    fg = fg_for(s["bg"]); tfill = fg if s["bg"] in DARK else INK
+    kind = s.get("type", "tip")
+    if s.get("kicker"):
+        pill(im, (W / 2, 290), s["kicker"], body_font(36, "Black"), C["groc"], INK, anchor="center")
+    y = shadow_text(d, (60, 400), s["title"], title_font(s.get("title_size", 96)), tfill, 960, off=7,
+                    align="center", shadow=sh_for(s["bg"]))
+    bottom = 1560
+    if kind == "promo":
+        img = Image.open(os.path.join(base_dir, s["image"])).convert("RGB")
+        cw = s.get("image_w", 600)
+        img = img.resize((cw, int(img.height * cw / img.width)), Image.LANCZOS)
+        x0, y0 = (W - cw) // 2, y + 50
+        card(im, (x0 - 10, y0 - 10, x0 + cw + 10, y0 + img.height + 10), INK, radius=28, border=10, shadow=16)
+        im.paste(img, (x0, y0))
+        if s.get("badge"):
+            pill(im, (W / 2, y0 + img.height + 50), s["badge"], body_font(38, "Black"),
+                 C["vermell"] if s["bg"] != "vermell" else C["verd"], C["crema"], anchor="center")
+    else:
+        if s.get("body"):
+            bf = body_font(s.get("body_size", 46), "Bold")
+            lines = wrap(d, s["body"], bf, 800)
+            lh = int(bf.size * 1.3)
+            hh = len(lines) * lh + 90
+            y0 = y + 50
+            card(im, (90, y0, W - 90, y0 + hh), "#FFFDF7")
+            text_block(d, (140, y0 + 45), s["body"], bf, INK, 800, 1.3, align="center")
+            y = y0 + hh
+        if s.get("avatar"):
+            ah = min(s.get("avatar_h", 620), bottom - y - 60)
+            if ah > 250:
+                avatar(im, s["avatar"], ah, (W / 2, bottom), flip=s.get("flip", False))
+        if s.get("badge"):
+            pill(im, (W / 2, bottom - 40), s["badge"], body_font(36, "Black"),
+                 C["vermell"] if s["bg"] != "vermell" else C["verd"], C["crema"], anchor="center")
+    pill(im, (W / 2, bottom + 40), "@acartoonteacher", body_font(30, "ExtraBold"), C["crema"], INK, anchor="center")
+    im.save(out, quality=95)
+
+
 def main(spec_path, outdir):
     spec = json.load(open(spec_path, encoding="utf-8"))
     os.makedirs(outdir, exist_ok=True)
@@ -210,6 +253,10 @@ def main(spec_path, outdir):
             fn(s, i, n, lang).save(os.path.join(outdir, f"{spec['slug']}_{i}.jpg"), quality=95)
     if "video_cover" in spec:
         video_cover(spec["video_cover"], os.path.join(outdir, f"{spec['slug']}_portada.jpg"))
+    if "stories" in spec:
+        base = os.path.dirname(os.path.abspath(spec_path))
+        for i, s in enumerate(spec["stories"], 1):
+            story(s, os.path.join(outdir, f"{spec['slug']}_story{i}.jpg"), base)
 
 
 if __name__ == "__main__":

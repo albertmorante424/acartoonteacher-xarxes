@@ -1,8 +1,9 @@
 # Contingut diari · @acartoonteacher (des del 29/11/2026)
 
-Cada dia es preparen dues peces:
+Cada dia es preparen tres coses:
 1. **Una publicació de 4 fotos** per a Instagram i TikTok (1080×1350, JPG) + text + hashtags. Es publica automàticament a Instagram.
 2. **Un reel/vídeo**: tema, portada (1080×1920), fitxa tècnica, guió amb temps, text de publicació i hashtags. L'usuari grava i envia només l'àudio; després es munta el vídeo final sincronitzat amb la seva veu. No es publica automàticament.
+3. **3 stories verticals** (1080×1920, JPG) a Instagram, publicades automàticament després del carrusel: (1) promo del carrusel, (2) idea ràpida, (3) pregunta a la comunitat.
 
 ## Rotació (calculada per data)
 Índex del dia = (dies des del 29/11/2026) mod 4.
@@ -23,14 +24,15 @@ Cada dia es preparen dues peces:
 - Portada de vídeo: avatar sencer (cos complet), títol dins de la zona central 4:5.
 - Subtítols del vídeo: a baix, píndola blanca, Montserrat, paraula activa ressaltada.
 - Temes: alternar pilars (idees d'aula, pedagogia i referents, tecnologia educativa, comunitat/reflexió). No repetir temes de l'historial. No inventar anècdotes personals, dades ni cites; si se cita un autor o estudi, comprovar-ho.
+- Stories: idioma de la publicació del dia; contingut entre y=280 i y=1560 (a dalt hi ha la barra de progrés i a baix el quadre de resposta); no tots tres del mateix fons; sense enllaços ni enquestes (l'API no permet adhesius). Exemple: `guia/exemple-stories.json`.
 - Música: la posa l'usuari en publicar, des de la biblioteca de la plataforma.
 
 ## Eines (al repositori)
 - `kit/cutout.py`: retalla el fons blanc dels avatars (`kit/avatars/IMG_*.jpeg`) → PNG.
-- `kit/render.py`: genera carrusel i portada a partir d'un JSON (exemples: `guia/exemple-post.json`, `guia/exemple-video.json`). Fonts a `kit/fonts/`.
+- `kit/render.py`: genera carrusel, portada de vídeo i stories a partir d'un JSON (exemples: `guia/exemple-post.json`, `guia/exemple-video.json`, `guia/exemple-stories.json`). Fonts a `kit/fonts/`.
 
 ## Historial
-| Data | Publicació | Vídeo |
-|---|---|---|
-| 2026-11-29 | Verd · CA · 4 maneres de fer silenci sense cridar | Crema · CA · Pregunta a 3 abans que a mi |
-| 2026-11-29 | Verd · CA · Freinet, el dilluns: 4 tècniques (text lliure, diari mural, correspondència, diari de classe) · publicat | Crema · CA · 3 usos dels codis QR a l'aula |
+| Data | Publicació | Vídeo | Stories |
+|---|---|---|---|
+| 2026-11-29 | Verd · CA · 4 maneres de fer silenci sense cridar | Crema · CA · Pregunta a 3 abans que a mi | — |
+| 2026-11-29 | Verd · CA · Freinet, el dilluns: 4 tècniques (text lliure, diari mural, correspondència, diari de classe) · publicat | Crema · CA · 3 usos dels codis QR a l'aula | pendent (3) |

@@ -1,0 +1,17 @@
+{
+  "slug": "2026-11-29_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Freinet,\nel dilluns", "title_size": 104,
+     "image": "2026-11-29_post_freinet-dilluns_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA",
+     "title": "Diari mural", "title_size": 110,
+     "body": "Un cartell amb tres columnes: Felicito, Critico, Proposo. El llegiu junts a l'assemblea de la setmana.",
+     "avatar": "IMG_5093", "avatar_h": 640},
+    {"type": "question", "bg": "crema", "kicker": "ET PREGUNTO",
+     "title": "Quina tècnica\nde Freinet\nfas servir?", "title_size": 96,
+     "body": "Respon-me per missatge: m'encanta saber com ho feu a les vostres aules.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}
