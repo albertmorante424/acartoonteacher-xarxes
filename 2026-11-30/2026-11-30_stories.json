@@ -1,0 +1,17 @@
+{
+  "slug": "2026-11-30_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "blau", "kicker": "NOU CARRUSEL",
+     "title": "La càmera\nde la tauleta", "title_size": 100,
+     "image": "2026-11-30_post_camera-aula_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Llegir i\nescoltar-se", "title_size": 104,
+     "body": "Que es gravin llegint en veu alta i s'escoltin. Ells mateixos troben on s'han encallat i ho tornen a provar.",
+     "avatar": "IMG_5093", "avatar_h": 640},
+    {"type": "question", "bg": "vermell", "kicker": "ET PREGUNTO",
+     "title": "Per a què fas\nservir la càmera\na l'aula?", "title_size": 88,
+     "body": "Respon-me per missatge: recolliré les idees més útils.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}

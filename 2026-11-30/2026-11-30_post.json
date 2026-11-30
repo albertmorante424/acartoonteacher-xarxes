@@ -1,0 +1,64 @@
+{
+ "slug": "2026-11-30_post_camera-aula",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "blau",
+   "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "La càmera de\nla tauleta:\n4 usos d'aula",
+   "subtitle": "Sense apps noves ni cap cost.",
+   "avatar": "IMG_5101",
+   "avatar_h": 700,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Mirar com aprenen",
+   "items": [
+    {
+     "title": "Fotografia el procés",
+     "body": "No només el resultat: l'esborrany, la construcció a mig fer, l'error. Amb tres fotos tens un petit portafoli per comentar amb ells.",
+     "color": "vermell"
+    },
+    {
+     "title": "Llegir i escoltar-se",
+     "body": "Es graven llegint un text en veu alta i s'escolten. Ells mateixos detecten on s'han encallat i ho tornen a provar.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Veure el que no es veu",
+   "items": [
+    {
+     "title": "Càmera lenta",
+     "num": "3",
+     "body": "Una pilota que bota, una gota que cau, un salt a educació física. A velocitat lenta apareixen detalls per descriure i discutir.",
+     "color": "vermell"
+    },
+    {
+     "title": "Lapse de temps",
+     "num": "4",
+     "body": "Una llavor que germina o el gel que es fon. Deixeu la tauleta quieta i compareu el principi i el final.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Ulls d'investigador",
+   "lines": [
+    "Abans de gravar, segueix els criteris del centre sobre la imatge dels infants.",
+    "Guarda't el post per a la propera sessió.",
+    "Quin ús hi afegiries tu? T'espero als comentaris!"
+   ],
+   "avatar": "IMG_5176",
+   "avatar_h": 760
+  }
+ ]
+}
