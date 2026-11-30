@@ -47,3 +47,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Micro-rutines de supervivència docent (28/10/2026): portada verda. Seqüència: Verd · Crema · Blau · Crema · Crema · Verd. Avatars: 5100, 5091, 5179, 5102, 5176, 5178.
 - 4 maneres de fer silenci sense cridar (29/11/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5178, 5102.
 - Freinet, el dilluns (29/11/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5179, 5102.
+- La càmera de la tauleta: 4 usos d'aula (30/11/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5101, 5176.
