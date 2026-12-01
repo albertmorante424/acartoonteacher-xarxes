@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-01_post_equip-families",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "COMUNITAT",
+   "title": "4 maneres\nde fer equip\namb les famílies",
+   "subtitle": "Escola i casa, remant cap al mateix costat.",
+   "avatar": "IMG_5093",
+   "avatar_h": 700,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Comunicar en positiu",
+   "items": [
+    {
+     "title": "Una bona notícia",
+     "body": "No escriguis només quan hi ha un problema. Un missatge breu per un progrés o un bon gest obre la porta per quan calgui parlar de coses difícils.",
+     "color": "vermell"
+    },
+    {
+     "title": "El què i el perquè",
+     "body": "Una nota curta cada quinzena: què estem aprenent i per què. A casa podran preguntar alguna cosa més que «què has fet avui?».",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Obrir la porta de l'aula",
+   "items": [
+    {
+     "title": "Famílies expertes",
+     "num": "3",
+     "body": "Un ofici, una afició, una recepta, una llengua. Convida-les a explicar-ho a classe: el saber de casa també entra a l'escola.",
+     "color": "verd"
+    },
+    {
+     "title": "Escolta primer",
+     "num": "4",
+     "body": "A les entrevistes, comença preguntant com veuen el seu fill o filla. El que passa a casa t'ajuda a entendre el que passa a l'aula.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "blau",
+   "title": "Un sol equip",
+   "lines": [
+    "No cal fer-ho tot: tria'n una per a aquest trimestre.",
+    "Guarda't el post per a la propera reunió.",
+    "Com connectes tu amb les famílies? T'espero als comentaris!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 690
+  }
+ ]
+}

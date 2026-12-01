@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-01_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "verd", "kicker": "NOU CARRUSEL",
+     "title": "Fer equip amb\nles famílies", "title_size": 96,
+     "image": "2026-12-01_post_equip-families_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Una bona\nnotícia", "title_size": 110,
+     "body": "Envia un missatge curt a una família per un progrés o un bon gest. Quan calgui parlar d'un problema, ja tindreu camí fet.",
+     "avatar": "IMG_5179", "avatar_h": 640},
+    {"type": "question", "bg": "vermell", "kicker": "ET PREGUNTO",
+     "title": "Què t'ajuda\na connectar amb\nles famílies?", "title_size": 88,
+     "body": "Respon-me per missatge: recolliré les idees que més us funcionen.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}
