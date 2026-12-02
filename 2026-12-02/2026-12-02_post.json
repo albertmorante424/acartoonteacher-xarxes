@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-02_post_lo-han-entendido",
+ "lang": "es",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "vermell",
+   "kicker": "IDEAS DE AULA",
+   "title": "4 formas de\nsaber si lo han\nentendido",
+   "subtitle": "Sin preguntar\n«¿lo habéis entendido?»",
+   "avatar": "IMG_5094",
+   "avatar_h": 700,
+   "title_size": 92
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Todos a la vez",
+   "items": [
+    {
+     "title": "Minipizarras",
+     "body": "Lanzas una pregunta, cada uno escribe la respuesta y la levantan a la vez. En un vistazo sabes quién va bien y quién no.",
+     "color": "vermell"
+    },
+    {
+     "title": "Del 1 al 5",
+     "body": "Muestran con los dedos cuánto dominan lo que acabáis de ver: 1, nada; 5, lo podría explicar. Rápido y sin papel.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Mientras trabajan\ny al salir",
+   "items": [
+    {
+     "title": "Semáforo en la mesa",
+     "num": "3",
+     "body": "Tres cartulinas: verde, sigo solo; amarillo, tengo dudas; rojo, necesito ayuda. Vas primero a los rojos.",
+     "color": "vermell"
+    },
+    {
+     "title": "Tiquet de salida",
+     "num": "4",
+     "body": "Antes de salir, una pregunta en un pósit. Lo lees en cinco minutos y decides por dónde empezar mañana.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Mira, ajusta, sigue",
+   "lines": [
+    "Un «sí» en grupo no te dice quién se ha perdido.",
+    "Guárdate el post para tu próxima clase.",
+    "¿Cuál usas tú? ¡Cuéntamelo en comentarios!"
+   ],
+   "avatar": "IMG_5176",
+   "avatar_h": 700
+  }
+ ]
+}

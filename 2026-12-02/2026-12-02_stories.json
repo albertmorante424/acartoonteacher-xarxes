@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-02_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "¿Lo han\nentendido?", "title_size": 104,
+     "image": "2026-12-02_post_lo-han-entendido_1.jpg", "image_w": 600, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÁPIDA",
+     "title": "Tiquet\nde salida", "title_size": 110,
+     "body": "Antes de salir, una pregunta en un pósit. Lo lees en cinco minutos y sabes por dónde empezar mañana.",
+     "avatar": "IMG_5093", "avatar_h": 640},
+    {"type": "question", "bg": "verd", "kicker": "TE PREGUNTO",
+     "title": "¿Cómo sabes\nque lo han\nentendido?", "title_size": 92,
+     "body": "Respóndeme por mensaje: recogeré las ideas que mejor os funcionan.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}
