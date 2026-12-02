@@ -49,3 +49,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Freinet, el dilluns (29/11/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5179, 5102.
 - La càmera de la tauleta: 4 usos d'aula (30/11/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5101, 5176.
 - 4 maneres de fer equip amb les famílies (01/12/2026): portada crema, 4 fotos. Seqüència: Crema · Verd · Crema · Blau. Avatars: 5093, 5179.
+- 4 formas de saber si lo han entendido (02/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5094, 5176.

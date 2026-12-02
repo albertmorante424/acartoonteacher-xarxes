@@ -38,3 +38,4 @@ Cada dia es preparen tres coses:
 | 2026-11-29 | Verd · CA · Freinet, el dilluns: 4 tècniques (text lliure, diari mural, correspondència, diari de classe) · publicat | Crema · CA · 3 usos dels codis QR a l'aula | 3/3 |
 | 2026-11-30 | Blau · CA · La càmera de la tauleta: 4 usos d'aula (procés, llegir i escoltar-se, càmera lenta, lapse de temps) · publicat | Vermell · CA · Tanca el dia amb 3 preguntes | 3/3 |
 | 2026-12-01 | Crema · CA · 4 maneres de fer equip amb les famílies (una bona notícia, el què i el perquè, famílies expertes, escolta primer) · publicat | Verd · CA · L'aula, el tercer mestre: 3 canvis a l'espai (Reggio Emilia) | 3/3 |
+| 2026-12-02 | Vermell · ES · 4 formas de saber si lo han entendido (minipizarras, del 1 al 5, semáforo, tiquet de salida) · publicat | Blau · ES · Abre la puerta de tu aula: 15 minutos de observación entre compañeros | 3/3 |
