@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-03_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Fes visible\nel pensament", "title_size": 100,
+     "image": "2026-12-03_post_rutines-pensament_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA",
+     "title": "Veig, penso,\nem pregunto", "title_size": 96,
+     "body": "Projecta una imatge i fes tres preguntes: què hi veus, què en penses i què et fa preguntar-te.",
+     "avatar": "IMG_5094", "avatar_h": 640},
+    {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+     "title": "Com fas\npensar en veu\nalta la classe?", "title_size": 92,
+     "body": "Respon-me per missatge: recolliré les rutines que més us funcionen.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-03_post_rutines-pensament",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "verd",
+   "kicker": "PEDAGOGIA",
+   "title": "4 rutines\nper fer visible\nel pensament",
+   "subtitle": "Idees de Project Zero (Harvard) per a qualsevol àrea.",
+   "avatar": "IMG_5176",
+   "avatar_h": 700,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per començar un tema",
+   "items": [
+    {
+     "title": "Veig, penso, em pregunto",
+     "body": "Mostra una imatge o un objecte. Què hi veus? Què en penses? Què et fa preguntar-te? Primer s'observa, després s'interpreta.",
+     "color": "vermell"
+    },
+    {
+     "title": "Penso, em pregunto, exploro",
+     "body": "Abans d'una unitat nova: què creus que ja en saps? Quins dubtes tens? Com ho podríem investigar? Les seves preguntes guien el projecte.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Per connectar i tancar",
+   "items": [
+    {
+     "title": "Connecto, amplio, desafio",
+     "num": "3",
+     "body": "Després d'una lectura: amb què ho connectes? Què t'ha obert una idea nova? Què encara et costa d'entendre?",
+     "color": "verd"
+    },
+    {
+     "title": "Abans pensava… ara penso…",
+     "num": "4",
+     "body": "Al final de la unitat, cada alumne completa les dues frases. Veuen com ha canviat la seva idea, i tu també.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Pensar\nen veu alta",
+   "lines": [
+    "Tria'n una i repeteix-la tot el trimestre: la força és la rutina.",
+    "Guarda't el post per a la propera unitat.",
+    "Quina rutina de pensament fas servir? T'espero als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 760
+  }
+ ]
+}
