@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-04_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Ciutadania\ndigital a l'aula", "title_size": 96,
+     "image": "2026-12-04_post_ciutadania-digital_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+     "title": "Abans d'una\nfoto, permís", "title_size": 100,
+     "body": "Abans de fer o enviar una foto d'algú, li preguntes. Si diu que no, és que no.",
+     "avatar": "IMG_5093", "avatar_h": 640},
+    {"type": "question", "bg": "crema", "kicker": "ET PREGUNTO",
+     "title": "Com parleu\nde pantalles\na classe?", "title_size": 96,
+     "body": "Respon-me per missatge: m'agradarà saber quines converses us funcionen.",
+     "avatar": "IMG_5094", "avatar_h": 640}
+  ]
+}

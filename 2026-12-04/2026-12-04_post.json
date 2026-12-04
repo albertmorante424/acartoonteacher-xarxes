@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-04_post_ciutadania-digital",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "blau",
+   "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "4 converses\nde ciutadania\ndigital",
+   "subtitle": "Per fer a classe abans que les necessitin.",
+   "avatar": "IMG_5091",
+   "avatar_h": 700,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Cuidar-se a la xarxa",
+   "items": [
+    {
+     "title": "La contrasenya és secreta",
+     "body": "Com el raspall de dents: és teva i no es deixa a ningú, ni al millor amic. Només la saben a casa.",
+     "color": "vermell"
+    },
+    {
+     "title": "Si et fa sentir malament, explica-ho",
+     "body": "Un missatge, un vídeo o un joc que et fa por o vergonya? Ho dius a un adult de confiança. Explicar-ho no és xivar-se.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Cuidar els altres",
+   "items": [
+    {
+     "title": "Demana permís abans d'una foto",
+     "num": "3",
+     "body": "Abans de fer o enviar una foto d'algú, li preguntes. Si diu que no, és que no.",
+     "color": "groc"
+    },
+    {
+     "title": "No tot el que hi ha és cert",
+     "num": "4",
+     "body": "Qui ho diu? Ho diu algú més? Davant d'una notícia sorprenent, primer ens preguntem i després ho compartim.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Parlar-ne\nabans que passi",
+   "lines": [
+    "Una conversa curta cada setmana fa més que una xerrada llarga un cop l'any.",
+    "Guarda't el post per a la propera tutoria.",
+    "Quina conversa afegiries tu? T'espero als comentaris!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 760
+  }
+ ]
+}
