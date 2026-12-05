@@ -52,3 +52,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - 4 formas de saber si lo han entendido (02/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5094, 5176.
 - 4 rutines per fer visible el pensament (03/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5176, 5102.
 - 4 converses de ciutadania digital (04/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5091, 5179.
+- 4 maneres de fer grups sense drames (05/12/2026): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5093, 5102.
