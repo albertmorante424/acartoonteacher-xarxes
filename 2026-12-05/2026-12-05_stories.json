@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-05_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "verd", "kicker": "NOU CARRUSEL",
+     "title": "Fer grups\nsense drames", "title_size": 100,
+     "image": "2026-12-05_post_fer-grups_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Pals\namb noms", "title_size": 110,
+     "body": "Un pal de gelat amb el nom de cada alumne. En treus dos o tres a l'atzar i ja tens grup.",
+     "avatar": "IMG_5176", "avatar_h": 640},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Com feu\nels grups\na classe?", "title_size": 100,
+     "body": "Respon-me per missatge: m'agradarà saber quin sistema us funciona.",
+     "avatar": "IMG_5094", "avatar_h": 640}
+  ]
+}

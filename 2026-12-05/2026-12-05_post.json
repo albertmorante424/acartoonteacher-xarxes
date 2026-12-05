@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-05_post_fer-grups",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "IDEES D'AULA",
+   "title": "4 maneres\nde fer grups\nsense drames",
+   "subtitle": "Adéu al «jo amb ell no hi vaig».",
+   "avatar": "IMG_5093",
+   "avatar_h": 700,
+   "title_size": 100
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Quan toca barrejar",
+   "items": [
+    {
+     "title": "Pals amb noms",
+     "body": "Un pal de gelat amb el nom de cada alumne. En treus dos o tres a l'atzar i ja tens grup. L'atzar no fa enfadar ningú.",
+     "color": "vermell"
+    },
+    {
+     "title": "Busca la teva parella",
+     "body": "Reparteix targetes que encaixen: una operació i el seu resultat, una paraula i el seu dibuix. Cada infant busca qui té la peça que falta.",
+     "color": "groc"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per anar a fons",
+   "items": [
+    {
+     "title": "Grups amb rols",
+     "num": "3",
+     "body": "Portaveu, secretari, guardià del temps i del material. Cada rol té una feina clara i van canviant cada setmana.",
+     "color": "verd"
+    },
+    {
+     "title": "Grups segons la tasca",
+     "num": "4",
+     "body": "Per a un repte, barreja nivells. Per reforçar, agrupa qui necessita el mateix. El grup no és fix: depèn de l'objectiu.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "verd",
+   "title": "El grup també\ns'aprèn",
+   "lines": [
+    "Deixa clar com es fa el grup abans de fer-lo: menys queixes, més feina.",
+    "Guarda't el post per al proper treball en equip.",
+    "Com feu els grups a la teva aula? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 760
+  }
+ ]
+}
