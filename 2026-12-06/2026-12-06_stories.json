@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-06_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "El temporizador\nen la pantalla", "title_size": 92,
+     "image": "2026-12-06_post_temporizador_1.jpg", "image_w": 600, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÁPIDA",
+     "title": "Un minuto\npara pensar", "title_size": 104,
+     "body": "Proyecta un minuto de cuenta atrás en silencio antes de que levanten la mano. Todos llegan con una idea.",
+     "avatar": "IMG_5094", "avatar_h": 640},
+    {"type": "question", "bg": "verd", "kicker": "TE PREGUNTO",
+     "title": "¿Para qué\nusas el\ntemporizador?", "title_size": 92,
+     "body": "Respóndeme por mensaje: recogeré los usos que mejor os funcionan.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}

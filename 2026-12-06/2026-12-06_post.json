@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-06_post_temporizador",
+ "lang": "es",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "vermell",
+   "kicker": "TECNOLOGÍA EDUCATIVA",
+   "title": "El temporizador\nen la pantalla:\n4 usos de aula",
+   "subtitle": "Que el reloj\nhable por ti.",
+   "avatar": "IMG_5101",
+   "avatar_h": 700,
+   "title_size": 88
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Para el ritmo\nde la clase",
+   "items": [
+    {
+     "title": "Transiciones",
+     "body": "«Tenemos dos minutos para recoger.» Proyectas la cuenta atrás y la mesa se ordena sin que repitas la consigna cinco veces.",
+     "color": "vermell"
+    },
+    {
+     "title": "Tiempo para pensar",
+     "body": "Un minuto en silencio antes de levantar la mano. Así no responden siempre los más rápidos y todos llegan con una idea.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Para trabajar\ncon autonomía",
+   "items": [
+    {
+     "title": "Bloques cortos",
+     "num": "3",
+     "body": "Divide la tarea larga en bloques con una pequeña pausa entre ellos. Ver el final cerca ayuda a arrancar.",
+     "color": "vermell"
+    },
+    {
+     "title": "Que lo pongan ellos",
+     "num": "4",
+     "body": "Antes de empezar, estiman cuánto tardarán y programan el temporizador. Al acabar, comparan: así aprenden a planificarse.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Menos avisos,\nmás tiempo",
+   "lines": [
+    "El reloj marca el ritmo; tú puedes acompañar.",
+    "Guárdalo para el lunes.",
+    "¿Para qué lo usas tú? ¡Cuéntamelo en comentarios!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 700
+  }
+ ]
+}
