@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-07_post_encara-no",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "verd",
+   "kicker": "PEDAGOGIA",
+   "title": "El poder\nde l'«encara»",
+   "subtitle": "4 idees de mentalitat de creixement (Carol Dweck) per a l'aula.",
+   "avatar": "IMG_5094",
+   "avatar_h": 700,
+   "title_size": 104
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Canvia les paraules",
+   "items": [
+    {
+     "title": "Afegeix «encara»",
+     "body": "Quan diuen «No sé dividir», hi afegeixes: «...encara». Una paraula que converteix un final en un camí.",
+     "color": "vermell"
+    },
+    {
+     "title": "Elogia el procés",
+     "body": "En lloc de «Que llest que ets!», digues què ha fet: «Has provat una altra estratègia i t'ha sortit». Esforç, estratègia i constància.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Fes lloc a l'error",
+   "items": [
+    {
+     "title": "L'error, una pista",
+     "num": "3",
+     "body": "Tria un error de la pissarra i resoleu-lo junts: on s'ha torçat el raonament? L'error es comenta, no es castiga.",
+     "color": "verd"
+    },
+    {
+     "title": "«Encara no» a la correcció",
+     "num": "4",
+     "body": "Si una tasca no està assolida, posa-hi «encara no» i dona una altra oportunitat amb una pista concreta.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Pas a pas,\namb «encara»",
+   "lines": [
+    "Comença per una sola frase: afegeix «encara» tota la setmana.",
+    "Guarda't el post per tenir-lo a mà.",
+    "Quina frase fas servir quan algú diu «no en sé»? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5176",
+   "avatar_h": 760
+  }
+ ]
+}

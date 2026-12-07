@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-07_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "El poder\nde l'«encara»", "title_size": 104,
+     "image": "2026-12-07_post_encara-no_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+     "title": "Afegeix\n«encara»", "title_size": 110,
+     "body": "Quan algú diu «No en sé», hi afegeixes «...encara». Una sola paraula li recorda que està aprenent.",
+     "avatar": "IMG_5093", "avatar_h": 640},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Com celebres\nels errors\na classe?", "title_size": 96,
+     "body": "Respon-me per missatge: recolliré les idees que millor us funcionen.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}
