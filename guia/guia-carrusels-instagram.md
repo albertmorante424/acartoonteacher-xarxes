@@ -54,3 +54,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - 4 converses de ciutadania digital (04/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5091, 5179.
 - 4 maneres de fer grups sense drames (05/12/2026): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5093, 5102.
 - El temporizador en la pantalla: 4 usos de aula (06/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5101, 5102.
+- El poder de l'«encara» (07/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5094, 5176.
