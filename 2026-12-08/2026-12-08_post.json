@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-08_post_lector-immersiu",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "blau",
+   "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "El lector\nimmersiu",
+   "subtitle": "4 funcions per ajudar a llegir a qui més li costa.",
+   "avatar": "IMG_5101",
+   "avatar_h": 700,
+   "title_size": 110
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per escoltar i seguir",
+   "items": [
+    {
+     "title": "Lectura en veu alta",
+     "body": "Llegeix el text i ressalta cada paraula mentre la diu. Pots triar la veu i baixar la velocitat.",
+     "color": "vermell"
+    },
+    {
+     "title": "Enfocament de línia",
+     "body": "Deixa visible només un tros del text i enfosqueix la resta. Ajuda a no perdre el fil.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Per entendre les paraules",
+   "items": [
+    {
+     "title": "Síl·labes",
+     "num": "3",
+     "body": "Separa les paraules en síl·labes. Va molt bé per desxifrar les paraules llargues.",
+     "color": "vermell"
+    },
+    {
+     "title": "Diccionari d'imatges",
+     "num": "4",
+     "body": "Toques una paraula, l'escoltes i en veus un dibuix. Comprova si està disponible en el teu idioma.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Llegir, a la\nseva mida",
+   "lines": [
+    "El trobaràs a Edge, Word, OneNote i Teams.",
+    "Prova'l amb un sol text aquesta setmana.",
+    "Quina eina de lectura us funciona? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 760
+  }
+ ]
+}

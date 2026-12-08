@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-08_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "El lector\nimmersiu", "title_size": 110,
+     "image": "2026-12-08_post_lector-immersiu_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+     "title": "Enfocament\nde línia", "title_size": 104,
+     "body": "Activa'l i només veuran un tros del text alhora. Menys soroll a la pàgina, menys ganes d'abandonar.",
+     "avatar": "IMG_5176", "avatar_h": 640},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Com ajudes\nqui encara\nno llegeix bé?", "title_size": 96,
+     "body": "Respon-me per missatge: recolliré les eines i trucs que millor us funcionen.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}
