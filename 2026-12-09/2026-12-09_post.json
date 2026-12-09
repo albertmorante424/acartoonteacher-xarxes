@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-09_post_calcul-mental-5-minuts",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "IDEES D'AULA",
+   "title": "Càlcul mental\nen 5 minuts",
+   "subtitle": "4 jocs per començar la classe de mates.",
+   "avatar": "IMG_5094",
+   "avatar_h": 700,
+   "title_size": 104
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Per escalfar",
+   "items": [
+    {
+     "title": "El número del dia",
+     "body": "Escrius un número a la pissarra, per exemple 24. Quantes maneres trobeu de fer-lo? 20+4, 6×4, 30−6…",
+     "color": "vermell"
+    },
+    {
+     "title": "Fes 10 (o 100)",
+     "body": "Dius un número i responen el que falta per arribar a 10. Quan ho dominen, passeu a 100.",
+     "color": "verd"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per fer pensar",
+   "items": [
+    {
+     "title": "Penso un número",
+     "num": "3",
+     "body": "«Penso un número, li sumo 5 i em dona 12.» Qui l'endevina i explica com ho ha fet, proposa el següent.",
+     "color": "blau"
+    },
+    {
+     "title": "Cadena de càlculs",
+     "num": "4",
+     "body": "Comences per 8 i vas dient: +5, ×2, −6… Al final, tothom ensenya el resultat a la vegada. Ajusta la velocitat al grup.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "verd",
+   "title": "Poc i cada dia",
+   "lines": [
+    "Cinc minuts diaris valen més que una hora un cop al mes.",
+    "Guarda't el post per a la propera classe de mates.",
+    "Quin joc de càlcul fas tu? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 760
+  }
+ ]
+}

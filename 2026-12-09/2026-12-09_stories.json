@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-09_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "verd", "kicker": "NOU CARRUSEL",
+     "title": "Càlcul mental\nen 5 minuts", "title_size": 96,
+     "image": "2026-12-09_post_calcul-mental-5-minuts_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "El número\ndel dia", "title_size": 108,
+     "body": "Escriu un número a la pissarra i demana totes les maneres de fer-lo. No hi ha una sola resposta correcta.",
+     "avatar": "IMG_5093", "avatar_h": 640},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Com escalfes\nles mates\na classe?", "title_size": 96,
+     "body": "Respon-me per missatge: recolliré els jocs que millor us funcionen.",
+     "avatar": "IMG_5091", "avatar_h": 640}
+  ]
+}
