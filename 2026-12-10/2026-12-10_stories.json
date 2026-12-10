@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-10_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "Montessori\nen primaria", "title_size": 100,
+     "image": "2026-12-10_post_montessori-primaria_1.jpg", "image_w": 600, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÁPIDA",
+     "title": "Soluciones\nen el reverso", "title_size": 100,
+     "body": "Pon las soluciones detrás de la ficha. Al acabar, la giran y se corrigen solos: descubren el error sin esperarte.",
+     "avatar": "IMG_5176", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "TE PREGUNTO",
+     "title": "¿Qué pueden\nhacer solos\nen tu aula?", "title_size": 92,
+     "body": "Respóndeme por mensaje: quiero saber qué rutinas de autonomía os funcionan.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

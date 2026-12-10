@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-10_post_montessori-primaria",
+ "lang": "es",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "vermell",
+   "kicker": "PEDAGOGÍA Y REFERENTES",
+   "title": "Montessori en\nprimaria:\n4 ideas para\ntu aula",
+   "subtitle": "Sin materiales caros\nni cambiar de escuela.",
+   "avatar": "IMG_5179",
+   "avatar_h": 680,
+   "title_size": 92
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Prepara el espacio",
+   "items": [
+    {
+     "title": "Ambiente preparado",
+     "body": "Cada cosa en su sitio y al alcance de su mano. Si pueden coger y guardar el material sin pedírtelo, ganan autonomía y tú, tiempo.",
+     "color": "vermell"
+    },
+    {
+     "title": "Elegir dentro de límites",
+     "body": "Ofrece dos o tres tareas y que decidan el orden o cuál hacen primero. Libertad sí, pero dentro de un marco que tú pones.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Da un paso atrás",
+   "items": [
+    {
+     "title": "El error se ve solo",
+     "num": "3",
+     "body": "Prepara actividades que se puedan autocorregir: una plantilla, unas soluciones en el reverso. Descubren el error sin esperar a que lo marques.",
+     "color": "vermell"
+    },
+    {
+     "title": "Observa antes de intervenir",
+     "num": "4",
+     "body": "Antes de ayudar, mira un minuto. Muchas veces resuelven solos, y lo que observas te dice qué necesitan de verdad.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Más autonomía,\nmenos «¡profe!»",
+   "lines": [
+    "Empieza por una sola idea y dale unas semanas.",
+    "Guárdalo para cuando prepares el aula en enero.",
+    "¿Cuál probarías primero? ¡Cuéntamelo en comentarios!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 680
+  }
+ ]
+}
