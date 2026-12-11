@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-11_post_rodari-inventar-histories",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "verd",
+   "kicker": "PEDAGOGIA I REFERENTS",
+   "title": "Rodari a l'aula:\n4 jocs per\ninventar\nhistòries",
+   "subtitle": "De la «Gramàtica\nde la fantasia» (1973).",
+   "avatar": "IMG_5176",
+   "avatar_h": 660,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per encendre la idea",
+   "items": [
+    {
+     "title": "El binomi fantàstic",
+     "body": "Dues paraules que no tenen res a veure, com «gos» i «armari». La història neix quan les fan conviure.",
+     "color": "vermell"
+    },
+    {
+     "title": "Què passaria si…?",
+     "body": "Una pregunta impossible per començar: què passaria si la nostra escola volés? Cada resposta obre un conte.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Per jugar amb\nel que ja saben",
+   "items": [
+    {
+     "title": "L'error creatiu",
+     "num": "3",
+     "body": "Una paraula mal escrita pot ser un personatge. Abans de corregir-la, pregunta: i si existís, què seria?",
+     "color": "verd"
+    },
+    {
+     "title": "Contes capgirats",
+     "num": "4",
+     "body": "Agafa un conte conegut i gira'l: una Caputxeta dolenta i un llop bo. Saben l'original, només han de canviar-lo.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Inventar també\ns'aprèn",
+   "lines": [
+    "Tria un joc i fes-ne un ritual de 10 minuts a la setmana.",
+    "Guarda't el post per a la pròxima sessió d'escriptura.",
+    "Quin provaries primer? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 680
+  }
+ ]
+}

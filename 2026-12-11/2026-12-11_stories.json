@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-11_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Rodari a l'aula", "title_size": 100,
+     "image": "2026-12-11_post_rodari-inventar-histories_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+     "title": "Dues paraules,\nun conte", "title_size": 100,
+     "body": "Cada infant escriu una paraula en un paper. Traieu-ne dues a l'atzar de la capsa i inventeu una història que les uneixi.",
+     "avatar": "IMG_5093", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "ET PREGUNTO",
+     "title": "Com feu volar\nla imaginació\na la teva aula?", "title_size": 88,
+     "body": "Respon-me per missatge: vull conèixer els vostres jocs per inventar històries.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}
