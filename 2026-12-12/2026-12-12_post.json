@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-12_post_programar-sense-pantalles",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "blau",
+   "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "Programar\nsense\npantalles:\n4 activitats",
+   "subtitle": "Pensament computacional\namb paper, cos i guix.",
+   "avatar": "IMG_5101",
+   "avatar_h": 640,
+   "title_size": 100
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Ordres pas a pas",
+   "items": [
+    {
+     "title": "El robot humà",
+     "body": "Un infant fa de robot i només obeeix fletxes: endavant, gira a la dreta, gira a l'esquerra. La resta el guia fins a la porta.",
+     "color": "vermell"
+    },
+    {
+     "title": "Dibuix amb codi",
+     "body": "En una quadrícula, uns escriuen fletxes per pintar caselles i els altres les segueixen. Surt el dibuix que esperaven?",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Pensar com\nun programador",
+   "items": [
+    {
+     "title": "L'algorisme de cada dia",
+     "num": "3",
+     "body": "Escriviu els passos per rentar-se les dents o fer un entrepà. Ordeneu-los i proveu-los: l'ordre importa!",
+     "color": "vermell"
+    },
+    {
+     "title": "Caça l'error",
+     "num": "4",
+     "body": "Dona'ls unes instruccions amb un pas equivocat. Les segueixen, troben on falla i el corregeixen.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Primer el cap,\ndesprés\nla màquina",
+   "lines": [
+    "Seqüenciar, provar i corregir: la base de programar, sense cap dispositiu.",
+    "Guarda't el post per a la pròxima sessió.",
+    "Quina provaries primer? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 680
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-12_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Programar\nsense pantalles", "title_size": 88,
+     "image": "2026-12-12_post_programar-sense-pantalles_1.jpg", "image_w": 560, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA",
+     "title": "El robot\nhumà", "title_size": 110,
+     "body": "Un infant fa de robot i només obeeix fletxes. La resta de la classe li dona les ordres per arribar fins a la porta.",
+     "avatar": "IMG_5093", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "ET PREGUNTO",
+     "title": "Com treballes\nla programació\na l'aula?", "title_size": 88,
+     "body": "Respon-me per missatge: amb pantalles, sense, o encara no t'hi has posat?",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}
