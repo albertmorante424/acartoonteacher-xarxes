@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-13_post_llegir-en-parella",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "IDEES D'AULA",
+   "title": "Llegir en\nparella:\n4 maneres",
+   "subtitle": "Més veu, més pràctica\ni menys vergonya.",
+   "avatar": "IMG_5179",
+   "avatar_h": 680,
+   "title_size": 104
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Per torns",
+   "items": [
+    {
+     "title": "Un paràgraf cadascú",
+     "body": "Un llegeix i l'altre segueix amb el dit. Després canvien. Qui escolta pot donar un cop de mà amb una paraula difícil.",
+     "color": "vermell"
+    },
+    {
+     "title": "Lectura en eco",
+     "body": "El lector més segur llegeix una frase i l'altre la repeteix amb la mateixa entonació. Fluïdesa sense pressió.",
+     "color": "verd"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Junts i\nentre cursos",
+   "items": [
+    {
+     "title": "A dues veus",
+     "num": "3",
+     "body": "Llegeixen el mateix text alhora, en veu baixa. Ningú es queda sol davant d'una paraula que s'encalla.",
+     "color": "blau"
+    },
+    {
+     "title": "Padrins de lectura",
+     "num": "4",
+     "body": "Un infant de cicle superior llegeix amb un de cicle inicial. Els grans preparen el conte i els petits l'escolten i hi participen.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "verd",
+   "title": "Llegir és\nmés fàcil\nen companyia",
+   "lines": [
+    "Deu minuts en parella fan llegir en veu alta tota la classe alhora.",
+    "Guarda't el post per a la pròxima sessió de lectura.",
+    "Quina proves primer? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 680
+  }
+ ]
+}

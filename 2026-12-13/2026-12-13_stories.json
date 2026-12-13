@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-13_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "blau", "kicker": "NOU CARRUSEL",
+     "title": "Llegir\nen parella", "title_size": 104,
+     "image": "2026-12-13_post_llegir-en-parella_1.jpg", "image_w": 560, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Lectura\nen eco", "title_size": 110,
+     "body": "El lector més segur llegeix una frase i l'altre la repeteix amb la mateixa entonació. Fluïdesa sense pressió.",
+     "avatar": "IMG_5093", "avatar_h": 620},
+    {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+     "title": "Com llegeixen\nen veu alta\nals teus grups?", "title_size": 84,
+     "body": "Respon-me per missatge: per parelles, a tota la classe o amb padrins de lectura?",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}
