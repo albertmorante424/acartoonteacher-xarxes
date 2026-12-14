@@ -61,3 +61,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Rodari a l'aula: 4 jocs per inventar històries (11/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5176, 5179.
 - Programar sense pantalles: 4 activitats (12/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5101, 5102.
 - Llegir en parella: 4 maneres (13/12/2026): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5179, 5102.
+- Trabajo en equipo: 4 estructuras cooperativas (14/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5093, 5176.
