@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-14_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "4 estructuras\ncooperativas", "title_size": 96,
+     "image": "2026-12-14_post_estructuras-cooperativas_1.jpg", "image_w": 600, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÁPIDA",
+     "title": "Lápices\nal centro", "title_size": 110,
+     "body": "Lápices en medio de la mesa: primero hablan y se ponen de acuerdo. Después, cada uno coge su lápiz y lo escribe.",
+     "avatar": "IMG_5094", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "TE PREGUNTO",
+     "title": "¿Cómo trabajan\nen equipo\nen tu aula?", "title_size": 82,
+     "body": "Respóndeme por mensaje: quiero saber qué estructuras os funcionan.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

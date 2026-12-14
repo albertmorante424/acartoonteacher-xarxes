@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-14_post_estructuras-cooperativas",
+ "lang": "es",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "vermell",
+   "kicker": "PEDAGOGÍA Y REFERENTES",
+   "title": "Trabajo en\nequipo:\n4 estructuras\ncooperativas",
+   "subtitle": "Del programa CA/AC\nde Pere Pujolàs.",
+   "avatar": "IMG_5093",
+   "avatar_h": 640,
+   "title_size": 90
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Para pensar y escribir",
+   "items": [
+    {
+     "title": "1-2-4",
+     "body": "Primero cada uno piensa su respuesta. Después la comparte en pareja. Al final, el equipo de cuatro acuerda una sola respuesta.",
+     "color": "vermell"
+    },
+    {
+     "title": "Folio giratorio",
+     "body": "Una hoja va pasando por el equipo y cada uno escribe su parte por turnos. Los demás miran y ayudan: lo escrito es de todo el equipo.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Para hablar y entender",
+   "items": [
+    {
+     "title": "Lápices al centro",
+     "num": "3",
+     "body": "Lápices en medio de la mesa: ahora se habla, no se escribe. Cuando se ponen de acuerdo, cada uno coge su lápiz y lo escribe.",
+     "color": "vermell"
+    },
+    {
+     "title": "Parada de tres minutos",
+     "num": "4",
+     "body": "Paras la explicación y cada equipo piensa tres dudas o preguntas. Luego, ronda: un portavoz por equipo plantea una.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Que nadie\ntrabaje solo",
+   "lines": [
+    "Elige una estructura y repítela hasta que sea rutina.",
+    "Guárdalo para tu próxima clase.",
+    "¿Cuál usas ya? ¡Cuéntamelo en comentarios!"
+   ],
+   "avatar": "IMG_5176",
+   "avatar_h": 680
+  }
+ ]
+}
