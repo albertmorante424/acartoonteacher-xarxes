@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-15_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Problemes\nde mates", "title_size": 104,
+     "image": "2026-12-15_post_problemes-de-mates_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA",
+     "title": "Problema\nsense pregunta", "title_size": 96,
+     "body": "Dona només l'enunciat i que la classe inventi quines preguntes s'hi poden fer. Després, en trieu una i la resoleu.",
+     "avatar": "IMG_5176", "avatar_h": 620},
+    {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+     "title": "Com treballes\nels problemes\na classe?", "title_size": 88,
+     "body": "Respon-me per missatge: m'encanta saber què us funciona a les vostres aules.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

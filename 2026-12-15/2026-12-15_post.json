@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-15_post_problemes-de-mates",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "verd",
+   "kicker": "IDEES D'AULA",
+   "title": "Problemes\nde mates:\n4 idees per\npensar-hi",
+   "subtitle": "Menys «quina operació\nés?» i més raonar.",
+   "avatar": "IMG_5094",
+   "avatar_h": 640,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Treu-li alguna cosa",
+   "items": [
+    {
+     "title": "Problema sense pregunta",
+     "body": "Dona només l'enunciat. Que la classe inventi quines preguntes s'hi poden fer i després en tria una per resoldre-la.",
+     "color": "vermell"
+    },
+    {
+     "title": "Problema sense números",
+     "body": "Explica la situació sense cap xifra. Primer decideixen com es resoldria; els números arriben al final.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Que el facin seu",
+   "items": [
+    {
+     "title": "Inventa'n un",
+     "num": "3",
+     "body": "A partir d'una operació, per exemple 24 ÷ 4, escriuen un problema que es resolgui així. Se l'intercanvien amb un company.",
+     "color": "verd"
+    },
+    {
+     "title": "Explica com ho has fet",
+     "num": "4",
+     "body": "La resposta no és només el resultat. Demana que expliquin el camí, amb paraules o amb un dibuix, i compareu-ne diversos.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Primer pensar,\ndesprés calcular",
+   "lines": [
+    "Tria'n una i fes-la servir un cop per setmana.",
+    "Guarda't el post per a la classe de mates.",
+    "Quina proves primer? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5178",
+   "avatar_h": 600
+  }
+ ]
+}
