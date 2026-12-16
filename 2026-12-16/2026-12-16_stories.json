@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-16_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Mapes\ndigitals", "title_size": 104,
+     "image": "2026-12-16_post_mapes-digitals_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+     "title": "Estima i\ndesprés mesura", "title_size": 96,
+     "body": "Quina distància hi ha de l'escola a la platja? Primer ho estimen i després ho comproveu amb l'eina de mesurar del mapa.",
+     "avatar": "IMG_5176", "avatar_h": 620},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Quin lloc\nvisitaríeu amb\nla classe?", "title_size": 90,
+     "body": "Respon-me per missatge: m'encanta saber on viatgen les vostres aules.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

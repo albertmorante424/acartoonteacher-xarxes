@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-16_post_mapes-digitals",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "blau",
+   "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "Mapes\ndigitals:\n4 usos\nd'aula",
+   "subtitle": "Viatjar, mesurar i\nexplicar sense sortir\nde classe.",
+   "avatar": "IMG_5093",
+   "avatar_h": 640,
+   "title_size": 104
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Explora i mesura",
+   "items": [
+    {
+     "title": "Passeja pel carrer",
+     "body": "Amb la vista de carrer, visiteu el lloc d'on parla la lectura o la lliçó. Que descriguin què veuen abans de dir on són.",
+     "color": "vermell"
+    },
+    {
+     "title": "Estima i després mesura",
+     "body": "Quants quilòmetres hi ha de l'escola a la platja o a la capital? Primer ho estimen i després ho comproven amb l'eina de mesurar.",
+     "color": "verd"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Fes-lo vostre",
+   "items": [
+    {
+     "title": "El mapa de la classe",
+     "num": "3",
+     "body": "Marqueu-hi els llocs de les sortides, del barri o dels contes. Cada punt amb una foto i una frase escrita per l'alumnat.",
+     "color": "blau"
+    },
+    {
+     "title": "La ruta del llibre",
+     "num": "4",
+     "body": "Seguiu sobre el mapa el viatge d'un personatge o d'un explorador. Cada parada és una excusa per llegir, escriure o calcular.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "El món,\na la pantalla\nde la classe",
+   "lines": [
+    "Comença per un sol ús i repeteix-lo durant el trimestre.",
+    "Guarda't el post per a la propera lliçó.",
+    "Quin lloc visitaríeu primer? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 600
+  }
+ ]
+}
