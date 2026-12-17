@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-17_post_vacances-de-debo",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "COMUNITAT",
+   "title": "Vacances\nde debò:\n4 idees per\ndesconnectar",
+   "subtitle": "Per tornar al gener\namb ganes.",
+   "avatar": "IMG_5100",
+   "avatar_h": 640,
+   "title_size": 94
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Abans de marxar",
+   "items": [
+    {
+     "title": "Deixa el gener a punt",
+     "body": "L'últim dia, apunta en un full què faràs la primera setmana de gener. Així no t'emportes la llista al cap.",
+     "color": "vermell"
+    },
+    {
+     "title": "Silencia l'escola",
+     "body": "Desactiva les notificacions del correu i dels grups de l'escola fins al dia abans de tornar.",
+     "color": "verd"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Durant les vacances",
+   "items": [
+    {
+     "title": "Posa-hi un límit",
+     "num": "3",
+     "body": "Si has de corregir o preparar alguna cosa, tria un sol matí i posa-hi hora d'acabar. La resta de dies, l'escola es queda tancada.",
+     "color": "blau"
+    },
+    {
+     "title": "Fes coses que no siguin d'escola",
+     "num": "4",
+     "body": "Llegeix per gust, camina, cuina, queda amb gent. No cal que tot acabi sent un recurs per a l'aula.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "verd",
+   "title": "Descansar\ntambé és\nfeina",
+   "lines": [
+    "La classe et necessita amb energia, no esgotat.",
+    "Guarda't el post per a l'últim dia de classe.",
+    "Com desconnectes tu? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 600
+  }
+ ]
+}

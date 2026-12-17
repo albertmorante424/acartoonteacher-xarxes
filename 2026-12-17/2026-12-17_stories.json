@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-17_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "blau", "kicker": "NOU CARRUSEL",
+     "title": "Vacances\nde debò", "title_size": 104,
+     "image": "2026-12-17_post_vacances-de-debo_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Deixa el gener\na punt", "title_size": 96,
+     "body": "L'últim dia de classe, apunta en un full què faràs la primera setmana de gener. Després, tanca la llibreta fins a la tornada.",
+     "avatar": "IMG_5176", "avatar_h": 620},
+    {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+     "title": "Com\ndesconnectes\ntu?", "title_size": 96,
+     "body": "Respon-me per missatge: m'encanta saber què us ajuda a carregar piles aquestes vacances.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}
