@@ -64,3 +64,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Trabajo en equipo: 4 estructuras cooperativas (14/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5093, 5176.
 - Problemes de mates: 4 idees per pensar-hi (15/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5094, 5178. (NO publicat automàticament: connector sense sessió.)
 - Mapes digitals: 4 usos d'aula (16/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5093, 5179. (NO publicat automàticament: connector sense sessió.)
+- Vacances de debò: 4 idees per desconnectar (17/12/2026): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5100, 5102. (NO publicat automàticament: connector sense sessió.)
