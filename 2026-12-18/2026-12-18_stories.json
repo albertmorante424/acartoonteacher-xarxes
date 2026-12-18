@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-18_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "Pausas activas\nde 2 minutos", "title_size": 96,
+     "image": "2026-12-18_post_pausas-activas_1.jpg", "image_w": 600, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÁPIDA",
+     "title": "Baila\ny congela", "title_size": 110,
+     "body": "Pones música y bailan en su sitio. Cuando la paras, se quedan como estatuas. Dos rondas y vuelta al trabajo.",
+     "avatar": "IMG_5176", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "TE PREGUNTO",
+     "title": "¿Cómo haces\nque se muevan\nen clase?", "title_size": 88,
+     "body": "Respóndeme por mensaje: quiero conocer vuestras pausas favoritas.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

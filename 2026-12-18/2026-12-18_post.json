@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-18_post_pausas-activas",
+ "lang": "es",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "vermell",
+   "kicker": "IDEAS DE AULA",
+   "title": "Pausas activas:\n4 descansos\nde 2 minutos",
+   "subtitle": "Para cuando la clase\nya no da más de sí.",
+   "avatar": "IMG_5178",
+   "avatar_h": 660,
+   "title_size": 92
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Mover el cuerpo",
+   "items": [
+    {
+     "title": "El espejo",
+     "body": "En parejas, uno hace movimientos lentos y el otro los imita como si fuera su reflejo. A los treinta segundos, cambian los papeles.",
+     "color": "vermell"
+    },
+    {
+     "title": "Baila y congela",
+     "body": "Pones música y bailan en su sitio. Cuando la paras, se quedan como estatuas. Dos o tres rondas y vuelta al trabajo.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Moverse y pensar",
+   "items": [
+    {
+     "title": "Saltos con tablas",
+     "num": "3",
+     "body": "Contáis en voz alta del 1 al 30 y en cada múltiplo de 3 dan un salto. Cambia la tabla y sube la dificultad.",
+     "color": "vermell"
+    },
+    {
+     "title": "Estirar y respirar",
+     "num": "4",
+     "body": "Brazos arriba mientras cogen aire, brazos abajo mientras lo sueltan. Cinco veces, despacio. Ideal para volver a la calma.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Dos minutos\nque te ahorran\nveinte",
+   "lines": [
+    "Úsalas antes de que la clase se desconecte, no después.",
+    "Guárdalo para la próxima sesión larga.",
+    "¿Cuál es tu pausa favorita? ¡Cuéntamelo en comentarios!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 660
+  }
+ ]
+}
