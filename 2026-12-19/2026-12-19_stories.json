@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-19_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Paraula\n+ imatge", "title_size": 104,
+     "image": "2026-12-19_post_doble-codificacio_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA",
+     "title": "Que ho\ndibuixin", "title_size": 104,
+     "body": "Després d'explicar un concepte, demana un esbós amb fletxes i etiquetes. No cal que sigui bonic: cal que s'entengui.",
+     "avatar": "IMG_5093", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "ET PREGUNTO",
+     "title": "Dibuixes\nquan\nexpliques?", "title_size": 100,
+     "body": "Respon-me per missatge: m'encanta saber quins esquemes i dibuixos feu servir a classe.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

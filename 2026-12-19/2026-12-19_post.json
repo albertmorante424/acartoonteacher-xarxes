@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-19_post_doble-codificacio",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "verd",
+   "kicker": "PEDAGOGIA",
+   "title": "Paraula\n+ imatge:\ndoble\ncodificació",
+   "subtitle": "4 idees per a l'aula,\na partir de Paivio.",
+   "avatar": "IMG_5176",
+   "avatar_h": 540,
+   "title_size": 92
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Mentre expliques",
+   "items": [
+    {
+     "title": "Explica damunt d'un esquema",
+     "body": "Parla mentre assenyales un dibuix o un diagrama senzill, en lloc de llegir el text de la pantalla.",
+     "color": "vermell"
+    },
+    {
+     "title": "Que ho dibuixin",
+     "body": "Després d'explicar un concepte, que en facin un esbós amb fletxes i etiquetes. No cal que sigui bonic: cal que s'entengui.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Per repassar",
+   "items": [
+    {
+     "title": "Línia del temps amb icones",
+     "num": "3",
+     "body": "Cada fet, amb una icona i una paraula clau. La història es veu i s'explica alhora.",
+     "color": "verd"
+    },
+    {
+     "title": "Mapa amb dibuixos",
+     "num": "4",
+     "body": "Un mapa conceptual on cada idea porta un petit dibuix al costat. Després, que l'expliquin a un company.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Dues pistes\nper recordar",
+   "lines": [
+    "Paivio (1971) proposa dos canals: el verbal i el visual.",
+    "Guarda't el post per a la propera explicació.",
+    "Quina idea provaràs? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 640
+  }
+ ]
+}
