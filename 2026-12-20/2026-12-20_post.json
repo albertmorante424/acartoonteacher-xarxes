@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-20_post_formularis-en-linia",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "blau",
+   "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "Formularis\nen línia:\n4 usos\nd'aula",
+   "subtitle": "Un recurs senzill\nque estalvia temps.",
+   "avatar": "IMG_5101",
+   "avatar_h": 560,
+   "title_size": 100
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per aprendre",
+   "items": [
+    {
+     "title": "Qüestionari que es corregeix sol",
+     "body": "Marca les respostes correctes en crear-lo. En acabar, cadascú veu el resultat i tu veus quines preguntes han costat més.",
+     "color": "vermell"
+    },
+    {
+     "title": "Enquesta i gràfic",
+     "body": "La classe respon una pregunta (com venim a l'escola?) i el formulari en fa el gràfic. Després, l'interpreteu junts.",
+     "color": "verd"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Per escoltar",
+   "items": [
+    {
+     "title": "Com estic avui?",
+     "num": "3",
+     "body": "Dues preguntes curtes a primera hora, amb emoticones. Et donen pistes de qui necessita una estona més.",
+     "color": "blau"
+    },
+    {
+     "title": "Bústia d'idees",
+     "num": "4",
+     "body": "Propostes i preguntes per a l'assemblea, sense haver de dir-les davant de tothom.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Poques\npreguntes,\nmolta info",
+   "lines": [
+    "Fes servir el compte del centre i demana només les dades necessàries.",
+    "Guarda't el post per al gener.",
+    "Quin ús li dones tu? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5176",
+   "avatar_h": 600
+  }
+ ]
+}

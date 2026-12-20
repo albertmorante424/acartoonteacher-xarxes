@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-20_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+     "title": "Formularis\nen línia", "title_size": 104,
+     "image": "2026-12-20_post_formularis-en-linia_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+     "title": "Enquesta\ni gràfic", "title_size": 104,
+     "body": "Una sola pregunta a la classe i el formulari en fa el gràfic. Després, l'interpreteu junts: mates amb dades de debò.",
+     "avatar": "IMG_5093", "avatar_h": 620},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Per a què\nfas servir els\nformularis?", "title_size": 92,
+     "body": "Respon-me per missatge: m'encanta saber quins usos els doneu a les vostres aules.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}
