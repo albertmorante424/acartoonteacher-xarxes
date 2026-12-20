@@ -67,3 +67,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Vacances de debò: 4 idees per desconnectar (17/12/2026): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5100, 5102. (NO publicat automàticament: connector sense sessió.)
 - Pausas activas: 4 descansos de 2 minutos (18/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5178, 5102. (NO publicat automàticament: connector sense sessió.)
 - Paraula + imatge: doble codificació (19/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5176, 5179. (NO publicat automàticament: connector sense sessió.)
+- Formularis en línia: 4 usos d'aula (20/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5101, 5176. (NO publicat automàticament: connector sense sessió.)
