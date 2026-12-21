@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-21_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "verd", "kicker": "NOU CARRUSEL",
+     "title": "Tornem de\nvacances", "title_size": 104,
+     "image": "2026-12-21_post_primer-dia-gener_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Cercle d'una\nparaula", "title_size": 100,
+     "body": "El primer dia, cadascú diu una paraula sobre les vacances. Qui no vulgui, pot passar.",
+     "avatar": "IMG_5179", "avatar_h": 620},
+    {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+     "title": "Com comences\nel trimestre\nde gener?", "title_size": 92,
+     "body": "Respon-me per missatge: m'encanta saber com feu la tornada a les vostres aules.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

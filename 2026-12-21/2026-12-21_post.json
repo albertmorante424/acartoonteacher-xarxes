@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-21_post_primer-dia-gener",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "IDEES D'AULA",
+   "title": "Tornem de\nvacances:\n4 idees per\nal primer dia",
+   "subtitle": "Guarda-te-les\nper al gener.",
+   "avatar": "IMG_5093",
+   "avatar_h": 560,
+   "title_size": 96
+  },
+  {
+   "type": "tips",
+   "bg": "blau",
+   "title": "Per retrobar-nos",
+   "items": [
+    {
+     "title": "Cercle d'una paraula",
+     "body": "Cadascú diu una paraula sobre les vacances. Qui no vulgui, pot passar: no tothom ha tingut unes festes fàcils.",
+     "color": "vermell"
+    },
+    {
+     "title": "Les vacances en vinyetes",
+     "body": "Un còmic de quatre vinyetes amb un moment que triïn ells. Escriuen, dibuixen i el comparteixen si volen.",
+     "color": "verd"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Per tornar a arrencar",
+   "items": [
+    {
+     "title": "Repassem les rutines",
+     "num": "3",
+     "body": "Torneu a practicar l'entrada, els senyals de silenci i on va cada material. Com al setembre, però en deu minuts.",
+     "color": "blau"
+    },
+    {
+     "title": "Comença amb un joc",
+     "num": "4",
+     "body": "Una activitat cooperativa curta abans de la primera fitxa. Torneu a ser grup abans de tornar a la feina.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "verd",
+   "title": "Primer,\nretrobar-se",
+   "lines": [
+    "El primer dia no cal córrer: el temari ja arribarà.",
+    "Guarda't el post per al gener.",
+    "Com comences tu el trimestre? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 600
+  }
+ ]
+}
