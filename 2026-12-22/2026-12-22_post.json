@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-22_post_rosenshine",
+ "lang": "es",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "vermell",
+   "kicker": "PEDAGOGÍA PARA EL AULA",
+   "title": "Rosenshine:\n4 claves para\nexplicar mejor",
+   "subtitle": "De sus principios de instrucción a tu clase.",
+   "avatar": "IMG_5093",
+   "avatar_h": 660,
+   "title_size": 92
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Mientras explicas",
+   "items": [
+    {
+     "title": "Pasos pequeños",
+     "body": "Explica una sola cosa nueva y deja que la practiquen antes de pasar a la siguiente.",
+     "color": "vermell"
+    },
+    {
+     "title": "Piensa en voz alta",
+     "body": "Resuelve un ejemplo en la pizarra contando qué decides y por qué: «Primero miro qué me piden…».",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Antes de soltarlos",
+   "items": [
+    {
+     "title": "Pregunta mucho",
+     "num": "3",
+     "body": "Y no solo a quien levanta la mano. Que todos respondan: en pizarrita, en parejas o con los dedos.",
+     "color": "vermell"
+    },
+    {
+     "title": "Practicad juntos",
+     "num": "4",
+     "body": "Haced los primeros ejercicios entre todos y corrige al momento. Cuando les salga, siguen solos.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "crema",
+   "title": "Yo lo hago,\nlo hacemos,\nlo haces tú",
+   "lines": [
+    "Elige una clave y pruébala en tu próxima explicación.",
+    "Guárdalo para preparar tus clases.",
+    "¿Cuál te cuesta más? ¡Cuéntamelo en comentarios!"
+   ],
+   "avatar": "IMG_5179",
+   "avatar_h": 660
+  }
+ ]
+}

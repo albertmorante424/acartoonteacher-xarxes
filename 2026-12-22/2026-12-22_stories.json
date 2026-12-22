@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-22_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "4 claves para\nexplicar mejor\n", "title_size": 96,
+     "image": "2026-12-22_post_rosenshine_1.jpg", "image_w": 540, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÁPIDA",
+     "title": "Piensa\nen voz alta", "title_size": 110,
+     "body": "Resuelve un ejemplo en la pizarra contando qué decides y por qué. Así ven cómo se piensa, no solo el resultado.",
+     "avatar": "IMG_5176", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "TE PREGUNTO",
+     "title": "¿Qué haces\ncuando no lo\nentienden?", "title_size": 92,
+     "body": "Respóndeme por mensaje: quiero saber cómo lo explicas de otra manera.",
+     "avatar": "IMG_5094", "avatar_h": 620}
+  ]
+}
