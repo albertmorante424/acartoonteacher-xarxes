@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-23_post_dictats-diferents",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "verd", "kicker": "IDEES D'AULA",
+   "title": "El dictat,\nd'una altra\nmanera", "title_size": 104,
+   "subtitle": "4 idees per pensar\nl'ortografia, no\nnomés copiar-la.",
+   "avatar": "IMG_5179", "avatar_h": 660},
+  {"type": "tips", "bg": "crema", "title": "En moviment",
+   "items": [
+    {"title": "Dictat corredor", "color": "vermell",
+     "body": "El text penja a la paret. Un hi va, memoritza un tros i torna a dictar-lo a la parella. A mig text, canvi de rol."},
+    {"title": "Dictat a dues veus", "color": "blau",
+     "body": "Cada membre de la parella té mig text. Se'l dicten per torns i, en acabar, el revisen junts."}
+   ]},
+  {"type": "tips", "bg": "blau", "title": "Per pensar-hi",
+   "items": [
+    {"title": "Dictat amb dubtes", "num": "3", "color": "verd",
+     "body": "Mentre escriuen, subratllen les paraules que no tenen clares. Després les busquen o les comenten."},
+    {"title": "Reconstruïm el text", "num": "4", "color": "vermell",
+     "body": "Llegeix un text curt dues vegades. En prenen notes i, en grup, el tornen a escriure amb les seves paraules."}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Menys nota,\nmés conversa",
+   "lines": ["Pregunta sempre: «Per què s'escriu així?»",
+    "Guarda't el post per al gener.",
+    "Com fas els dictats a classe? Explica-m'ho als comentaris!"],
+   "avatar": "IMG_5102", "avatar_h": 590}
+ ]
+}

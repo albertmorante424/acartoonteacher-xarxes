@@ -1,0 +1,17 @@
+{
+ "slug": "2026-12-23_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+   "title": "El dictat,\nd'una altra manera", "title_size": 78,
+   "image": "2026-12-23_post_dictats-diferents_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+   "title": "Dictat\namb dubtes", "title_size": 104,
+   "body": "Mentre escriuen, subratllen les paraules que no tenen clares. Dubtar també és saber ortografia!",
+   "avatar": "IMG_5176", "avatar_h": 620},
+  {"type": "question", "bg": "crema", "kicker": "ET PREGUNTO",
+   "title": "Dictats:\nsí o no?", "title_size": 108,
+   "body": "Respon-me per missatge: en fas a classe? Com els fas? M'encantarà llegir-te.",
+   "avatar": "IMG_5094", "avatar_h": 640}
+ ]
+}
