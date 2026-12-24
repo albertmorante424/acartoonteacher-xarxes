@@ -54,11 +54,11 @@ IA per preparar classes: 4 usos per a mestres 🤖 I revisa-ho sempre! Tu, per a
 | 0–3 s | Mestre, mestra: aquest gener, no et facis deu propòsits. | NO FACIS 10 PROPÒSITS | IMG_5091 |
 | 3–8 s | Fes-te'n només un. I amb aquestes tres claus, serà més fàcil que duri. | NOMÉS UN | IMG_5093 |
 | 8–17 s | U: que sigui petit. No «innovaré més», sinó «cada divendres faré un joc de càlcul». | 1 · PETIT I CONCRET | IMG_5179 |
-| 17–26 s | Dos: enganxa'l a una cosa que ja fas. Després del pati, abans de plegar, en passar llista. | 2 · ENGANXA'L A UNA RUTINA | IMG_5176 |
+| 17–26 s | Dos: enganxa'l a una cosa que ja fas. Després del pati, abans de plegar o just en passar llista al matí. | 2 · ENGANXA'L A UNA RUTINA | IMG_5176 |
 | 26–34 s | Tres: explica'l a algú del claustre. I al cap d'un mes, en parleu cinc minuts. | 3 · EXPLICA'L A ALGÚ | IMG_5178 |
 | 34–42 s | Si un dia falles, no passa res: l'endemà hi tornes. Quin serà el teu? Escriu-lo als comentaris! | QUIN SERÀ EL TEU? ✏️ | IMG_5102 |
 
-(≈ 86 paraules de veu)
+(≈ 90 paraules de veu)
 
 **Text per a la publicació**
 Aquest gener, un sol propòsit d'aula ✏️ Tres claus: que sigui petit i concret, que vagi enganxat a una rutina que ja tens i que l'expliquis a algú del claustre. Quin serà el teu? 👇
