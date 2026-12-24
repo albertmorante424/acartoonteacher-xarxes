@@ -1,0 +1,17 @@
+{
+ "slug": "2026-12-24_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+   "title": "IA per preparar\nclasses", "title_size": 92,
+   "image": "2026-12-24_post_ia-preparar-classes_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+   "title": "Un text,\ntres nivells", "title_size": 104,
+   "body": "Enganxa un text teu a la IA i demana'n una versió més senzilla i una de més rica. Revisa-les abans de repartir-les.",
+   "avatar": "IMG_5176", "avatar_h": 620},
+  {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+   "title": "Fas servir\nla IA per\npreparar classes?", "title_size": 84,
+   "body": "Respon-me per missatge: m'encanta saber què us funciona i què no.",
+   "avatar": "IMG_5094", "avatar_h": 620}
+ ]
+}

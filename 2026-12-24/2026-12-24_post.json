@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-24_post_ia-preparar-classes",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "blau", "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "IA per\npreparar\nclasses:\n4 usos",
+   "subtitle": "Tu decideixes,\nella t'ajuda.",
+   "avatar": "IMG_5101", "avatar_h": 560, "title_size": 100},
+  {"type": "tips", "bg": "crema", "title": "Per adaptar",
+   "items": [
+    {"title": "Un text, tres nivells",
+     "body": "Enganxa-hi un text teu i demana'n una versió més senzilla i una de més rica. El mateix tema per a tothom.",
+     "color": "vermell"},
+    {"title": "Exercicis semblants",
+     "body": "Dona-li un exercici de model i demana'n deu de semblants, de fàcil a difícil. Comprova'n les solucions.",
+     "color": "verd"}
+   ]},
+  {"type": "tips", "bg": "verd", "title": "Per pensar",
+   "items": [
+    {"title": "Preguntes per conversar", "num": "3",
+     "body": "Digues-li el tema i el curs, i demana preguntes obertes. Queda't només amb les dues o tres millors.",
+     "color": "blau"},
+    {"title": "On s'encallaran?", "num": "4",
+     "body": "Pregunta quins errors són habituals en aquell contingut i prepara un exemple per a cadascun.",
+     "color": "vermell"}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Revisa-ho\nsempre",
+   "lines": [
+    "La IA s'equivoca. I no hi posis mai noms ni dades de l'alumnat.",
+    "Guarda't el post per al gener.",
+    "Tu, per a què la fas servir? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102", "avatar_h": 580}
+ ]
+}
