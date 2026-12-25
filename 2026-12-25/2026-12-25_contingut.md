@@ -34,7 +34,7 @@ Mestre nou a l'escola? 4 maneres d'acollir-lo 👋 Què et va ajudar a tu quan e
 
 ## (b) Stories — Català
 1. `2026-12-25_stories_story1.jpg` (blau) — **Promo:** «NOU CARRUSEL · Mestre nou a l'escola» amb la portada i el distintiu «EL TENS AL PERFIL».
-2. `2026-12-25_stories_story2.jpg` (crema) — **Idea ràpida:** «Un full amb l'essencial»: horaris, torns de pati, claus i a qui preguntar cada cosa. Una sola cara, a punt per al primer dia.
+2. `2026-12-25_stories_story2.jpg` (crema) — **Idea ràpida:** «Un full amb l'essencial»: horaris, torns de pati, claus i a qui preguntar cada cosa. Tot en una sola cara.
 3. `2026-12-25_stories_story3.jpg` (verd) — **Pregunta:** «Com acolliu els mestres nous?» Respon-me per missatge: m'encanta saber com ho feu a la vostra escola.
 
 ## (c) Vídeo — Verd · Català (NO es publica automàticament)

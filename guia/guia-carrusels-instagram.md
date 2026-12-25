@@ -72,3 +72,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Rosenshine: 4 claves para explicar mejor (22/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5093, 5179. (NO publicat automàticament: connector sense sessió.)
 - El dictat, d'una altra manera: 4 idees (23/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5179, 5102. (NO publicat automàticament: connector sense sessió.)
 - IA per preparar classes: 4 usos (24/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5101, 5102. (NO publicat automàticament: connector sense sessió.)
+- Mestre nou a l'escola: 4 maneres d'acollir-lo (25/12/2026): portada crema, 4 fotos. Seqüència: Crema · Verd · Crema · Blau. Avatars: 5179, 5102. (NO publicat automàticament: connector sense sessió.)
