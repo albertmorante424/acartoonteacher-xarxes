@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-25_stories",
+  "lang": "ca",
+  "stories": [
+    {"type": "promo", "bg": "blau", "kicker": "NOU CARRUSEL",
+     "title": "Mestre nou\na l'escola", "title_size": 104,
+     "image": "2026-12-25_post_acollir-mestre-nou_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+    {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+     "title": "Un full amb\nl'essencial", "title_size": 100,
+     "body": "Horaris, torns de pati, claus i a qui preguntar cada cosa. Una sola cara, a punt per al primer dia.",
+     "avatar": "IMG_5093", "avatar_h": 620},
+    {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+     "title": "Com acolliu\nels mestres\nnous?", "title_size": 100,
+     "body": "Respon-me per missatge: m'encanta saber com ho feu a la vostra escola.",
+     "avatar": "IMG_5091", "avatar_h": 620}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-25_post_acollir-mestre-nou",
+ "lang": "ca",
+ "carousel": [
+  {
+   "type": "cover",
+   "bg": "crema",
+   "kicker": "FEM CLAUSTRE",
+   "title": "Mestre nou\na l'escola:\n4 maneres\nd'acollir-lo",
+   "subtitle": "Per al gener,\nquan arribin\ncares noves.",
+   "avatar": "IMG_5179",
+   "avatar_h": 600,
+   "title_size": 100
+  },
+  {
+   "type": "tips",
+   "bg": "verd",
+   "title": "Abans que entri a l'aula",
+   "items": [
+    {
+     "title": "Un full amb l'essencial",
+     "body": "Horaris, torns de pati, claus, fotocopiadora i a qui preguntar cada cosa. Una sola cara, res de dossiers.",
+     "color": "vermell"
+    },
+    {
+     "title": "Un company de referència",
+     "body": "Una persona amb nom, no «pregunta a qui vulguis». Així sap a quina porta trucar quan té un dubte.",
+     "color": "blau"
+    }
+   ]
+  },
+  {
+   "type": "tips",
+   "bg": "crema",
+   "title": "Durant la primera setmana",
+   "items": [
+    {
+     "title": "Explica-li la classe",
+     "num": "3",
+     "body": "Les rutines que funcionen, els senyals que ja coneixen i què ajuda cada infant. Deu minuts que n'estalvien molts.",
+     "color": "verd"
+    },
+    {
+     "title": "Pregunta-li com va",
+     "num": "4",
+     "body": "Un cafè el divendres i una pregunta: «Què necessites?». I escolta també les idees que porta d'altres escoles.",
+     "color": "vermell"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "bg": "blau",
+   "title": "Tots hem estat\nels nous",
+   "lines": [
+    "Acollir bé no demana gaire temps: demana pensar-hi abans.",
+    "Envia el post al teu claustre.",
+    "Què et va ajudar a tu quan eres nou o nova? Explica-m'ho!"
+   ],
+   "avatar": "IMG_5102",
+   "avatar_h": 600
+  }
+ ]
+}
