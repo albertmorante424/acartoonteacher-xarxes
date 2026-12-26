@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-26_post_bruner-mates",
+ "lang": "es",
+ "carousel": [
+  {"type": "cover", "bg": "vermell", "kicker": "PEDAGOGÍA PARA EL AULA",
+   "title": "Bruner en mates:\ntócalo, dibújalo,\nescríbelo",
+   "subtitle": "4 ideas para que los números tengan sentido.",
+   "avatar": "IMG_5176", "avatar_h": 680, "title_size": 84},
+  {"type": "tips", "bg": "crema", "title": "Antes de los números",
+   "items": [
+    {"title": "Tócalo", "body": "Empieza con objetos. Para 12 ÷ 3, repartid 12 tapones entre 3 platos y contad cuántos hay en cada uno.", "color": "vermell"},
+    {"title": "Dibújalo", "body": "Guarda los tapones y pide un dibujo de lo que han hecho: 3 círculos con 4 puntos dentro.", "color": "blau"}
+   ]},
+  {"type": "tips", "bg": "verd", "title": "Y ahora, los símbolos",
+   "items": [
+    {"title": "Escríbelo", "num": "3", "body": "Escribid 12 ÷ 3 = 4 al lado del dibujo. ¿Dónde está el 12? ¿Y el 3? ¿Y el 4? Que lo señalen.", "color": "vermell"},
+    {"title": "Vuelve atrás", "num": "4", "body": "Dales 15 ÷ 5 y que lo dibujen o lo monten con tapones. Si alguien se atasca, vuelve al paso anterior.", "color": "blau"}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Primero las\nmanos, luego\nel lápiz",
+   "lines": ["Elige una operación y pásala por los tres pasos.", "Guárdalo para tu próxima clase de mates.", "¿Qué material usas tú? ¡Cuéntamelo en comentarios!"],
+   "avatar": "IMG_5102", "avatar_h": 590}
+ ]
+}
