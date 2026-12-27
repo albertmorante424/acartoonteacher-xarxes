@@ -74,3 +74,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - IA per preparar classes: 4 usos (24/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5101, 5102. (NO publicat automàticament: connector sense sessió.)
 - Mestre nou a l'escola: 4 maneres d'acollir-lo (25/12/2026): portada crema, 4 fotos. Seqüència: Crema · Verd · Crema · Blau. Avatars: 5179, 5102. (NO publicat automàticament: connector sense sessió.)
 - Bruner en mates: tócalo, dibújalo, escríbelo (26/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5176, 5102. (NO publicat automàticament: connector sense sessió.)
+- Revisar no és passar a net: 4 idees (27/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5094, 5102. (NO publicat automàticament: connector sense sessió.)
