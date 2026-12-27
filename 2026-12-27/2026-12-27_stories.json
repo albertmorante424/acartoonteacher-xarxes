@@ -1,0 +1,17 @@
+{
+ "slug": "2026-12-27_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+   "title": "Revisar no és\npassar a net", "title_size": 88,
+   "image": "2026-12-27_post_revisar-textos_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA",
+   "title": "2 estrelles\ni 1 desig", "title_size": 108,
+   "body": "Un company llegeix el text i escriu dues coses que li agraden i una que milloraria.",
+   "avatar": "IMG_5102", "avatar_h": 620},
+  {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+   "title": "Què els costa\nmés de revisar?", "title_size": 88,
+   "body": "Les idees, els punts, l'ortografia... Respon-me per missatge i ho comentem!",
+   "avatar": "IMG_5179", "avatar_h": 640}
+ ]
+}

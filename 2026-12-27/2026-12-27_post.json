@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-27_post_revisar-textos",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "verd", "kicker": "IDEES D'AULA",
+   "title": "Revisar no\nés passar\na net", "title_size": 112,
+   "subtitle": "4 idees perquè\nmillorin els seus\ntextos de debò.",
+   "avatar": "IMG_5094", "avatar_h": 660},
+  {"type": "tips", "bg": "crema", "title": "Primer, tot sols",
+   "items": [
+    {"title": "Llegeix-lo en veu alta", "color": "vermell",
+     "body": "Abans de lliurar-lo, cadascú se'l llegeix a si mateix. On s'entrebanca, potser hi ha una frase per arreglar."},
+    {"title": "Una cosa cada cop", "color": "blau",
+     "body": "Primera lectura: s'entén? Segona: hi falta algun punt? Tercera: ortografia. Tot alhora és massa."}
+   ]},
+  {"type": "tips", "bg": "blau", "title": "Després, en companyia",
+   "items": [
+    {"title": "2 estrelles i 1 desig", "num": "3", "color": "verd",
+     "body": "Un company llegeix el text i escriu dues coses que li agraden i una que milloraria."},
+    {"title": "La frase del dia", "num": "4", "color": "vermell",
+     "body": "Escriu a la pissarra una frase senzilla, inventada per tu. Entre tots, la feu més clara o més rica."}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Un text,\ndues vides",
+   "lines": ["Tria'n una i prova-la amb un text curt.",
+    "Guarda't el post per al gener.",
+    "Com revisen els textos a la teva classe? T'espero als comentaris!"],
+   "avatar": "IMG_5102", "avatar_h": 590}
+ ]
+}
