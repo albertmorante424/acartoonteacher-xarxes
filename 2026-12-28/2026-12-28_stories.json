@@ -1,0 +1,17 @@
+{
+ "slug": "2026-12-28_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+   "title": "El full de càlcul\na l'aula", "title_size": 88,
+   "image": "2026-12-28_post_full-de-calcul_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+   "title": "El temps\nde cada dia", "title_size": 104,
+   "body": "Cada matí, un alumne apunta la temperatura al full de càlcul. A final de mes, feu-ne el gràfic.",
+   "avatar": "IMG_5093", "avatar_h": 620},
+  {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+   "title": "Quines dades\nrecolliu\na classe?", "title_size": 96,
+   "body": "Respon-me per missatge: el temps, els llibres llegits, les votacions… m'encanta saber-ho.",
+   "avatar": "IMG_5094", "avatar_h": 620}
+ ]
+}

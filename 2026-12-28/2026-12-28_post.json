@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-28_post_full-de-calcul",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "blau", "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "El full\nde càlcul:\n4 usos\nd'aula",
+   "subtitle": "Dades de debò,\nmates de debò.",
+   "avatar": "IMG_5176", "avatar_h": 560, "title_size": 100},
+  {"type": "tips", "bg": "crema", "title": "Per recollir dades",
+   "items": [
+    {"title": "El temps de cada dia",
+     "body": "Cada matí, un alumne hi apunta la temperatura. A final de mes, feu-ne el gràfic i comenteu què hi veieu.",
+     "color": "vermell"},
+    {"title": "La votació de classe",
+     "body": "Quin llibre llegim? Compteu els vots, ompliu la taula i compareu el gràfic de barres amb el circular.",
+     "color": "verd"}
+   ]},
+  {"type": "tips", "bg": "verd", "title": "Per calcular",
+   "items": [
+    {"title": "El pressupost", "num": "3",
+     "body": "Planifiqueu un berenar de classe: producte, quantitat i preu. Si canvieu una xifra, el total canvia sol.",
+     "color": "blau"},
+    {"title": "La màquina de taules", "num": "4",
+     "body": "Escriuen un número i una fórmula en fa la taula de multiplicar. Primer diuen el resultat; després, el comproven.",
+     "color": "vermell"}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Primer pensar,\ndesprés teclejar",
+   "lines": [
+    "Abans de fer el gràfic, pregunta: què creieu que sortirà?",
+    "Guarda't el post per al gener.",
+    "Tu, per a què el fas servir a classe? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5102", "avatar_h": 580}
+ ]
+}
