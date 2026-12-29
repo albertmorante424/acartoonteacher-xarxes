@@ -1,0 +1,25 @@
+{
+ "slug": "2026-12-29_post_jocs-de-taula",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "crema", "kicker": "IDEES D'AULA",
+   "title": "Jocs de taula\na classe:\n4 idees",
+   "subtitle": "Per si els Reis\nen porten algun\na l'escola.",
+   "avatar": "IMG_5179", "avatar_h": 680, "title_size": 104},
+  {"type": "tips", "bg": "blau", "title": "Jugar i aprendre alhora",
+   "items": [
+    {"title": "Mates amb daus", "body": "Tireu dos daus i sumeu, resteu o multipliqueu. Qui treu el resultat més alt explica com l'ha calculat.", "color": "vermell"},
+    {"title": "Regles per llegir", "body": "En grup, llegiu les instruccions d'un joc nou i expliqueu-les a la resta. És comprensió lectora amb un motiu.", "color": "verd"}
+   ]},
+  {"type": "tips", "bg": "crema", "title": "Ara els autors són ells",
+   "items": [
+    {"title": "Canvia una regla", "num": "3", "body": "Agafeu un joc que ja sabeu i canvieu-ne una sola regla. Jugueu-hi: és més divertit? És just per a tothom?", "color": "blau"},
+    {"title": "Inventa el teu joc", "num": "4", "body": "Un tauler de cartolina, taps com a fitxes i preguntes del tema que feu. L'altra classe el prova i us diu què milloraria.", "color": "vermell"}
+   ]},
+  {"type": "cta", "bg": "verd", "title": "Primer juga-hi tu",
+   "lines": ["Prova el joc abans de portar-lo a classe: sabràs quant dura i on s'encallaran.",
+    "Guarda't el post per al gener.",
+    "Quin joc no falta mai a la teva aula? Explica-m'ho!"],
+   "avatar": "IMG_5102", "avatar_h": 600}
+ ]
+}
