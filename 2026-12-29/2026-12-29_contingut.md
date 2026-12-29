@@ -35,7 +35,7 @@ Jocs de taula a classe: 4 idees per al gener 🎲 Quin no falta mai a la teva au
 ## (b) Stories — Català
 1. `2026-12-29_stories_story1.jpg` (verd) — **Promo:** «NOU CARRUSEL · Jocs de taula a classe» amb la portada i el distintiu «EL TENS AL PERFIL».
 2. `2026-12-29_stories_story2.jpg` (crema) — **Idea ràpida:** «Canvia una regla»: agafeu un joc que ja sabeu i canvieu-ne una sola regla. Jugueu-hi i decidiu: és més divertit? És just per a tothom?
-3. `2026-12-29_stories_story3.jpg` (blau) — **Pregunta:** «Quin joc no falta mai a la teva aula?» Respon-me per missatge: quin joc és i a quin curs hi jugueu?
+3. `2026-12-29_stories_story3.jpg` (blau) — **Pregunta:** «Quin joc no falta mai a la teva aula?» Respon-me per missatge: quin joc és? A quin curs hi jugueu?
 
 ## (c) Vídeo — Verd · Català (NO es publica automàticament)
 **Tema:** Barreja els exercicis: la pràctica intercalada (pilar: pedagogia i referents)

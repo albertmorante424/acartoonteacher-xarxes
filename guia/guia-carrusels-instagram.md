@@ -76,3 +76,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - Bruner en mates: tócalo, dibújalo, escríbelo (26/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5176, 5102. (NO publicat automàticament: connector sense sessió.)
 - Revisar no és passar a net: 4 idees (27/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5094, 5102. (NO publicat automàticament: connector sense sessió.)
 - El full de càlcul: 4 usos d'aula (28/12/2026): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5176, 5102. (NO publicat automàticament: connector sense sessió.)
+- Jocs de taula a classe: 4 idees (29/12/2026): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5179, 5102. (NO publicat automàticament: connector sense sessió.)
