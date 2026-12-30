@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-30_post_puzzle-aronson",
+ "lang": "es",
+ "carousel": [
+  {"type": "cover", "bg": "vermell", "kicker": "PEDAGOGÍA PARA EL AULA",
+   "title": "El puzle de\nAronson en\n4 pasos",
+   "subtitle": "Cada alumno tiene una pieza. El grupo las necesita todas.",
+   "avatar": "IMG_5093", "avatar_h": 680, "title_size": 96},
+  {"type": "tips", "bg": "crema", "title": "Reparte las piezas",
+   "items": [
+    {"title": "Un tema, 4 partes", "body": "Haz grupos de 4 y da una parte a cada alumno. De un animal: cuerpo, comida, hábitat y crías.", "color": "vermell"},
+    {"title": "Reunión de expertos", "body": "Se juntan los que tienen la misma parte. Leen, resuelven dudas y ensayan cómo contarla.", "color": "blau"}
+   ]},
+  {"type": "tips", "bg": "verd", "title": "Montad el puzle",
+   "items": [
+    {"title": "Vuelta al grupo", "num": "3", "body": "Cada experto explica su parte con sus palabras. Los demás preguntan y toman notas.", "color": "vermell"},
+    {"title": "Todos, de todo", "num": "4", "body": "Acaba con unas preguntas individuales sobre las 4 partes. Así escuchar también cuenta.", "color": "blau"}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Sin tu pieza,\nel puzle no\nse acaba",
+   "lines": ["Empieza con un texto corto y una sola sesión.", "Guárdalo para tu próxima unidad.", "¿Con qué tema lo probarías? ¡Cuéntamelo en comentarios!"],
+   "avatar": "IMG_5102", "avatar_h": 590}
+ ]
+}

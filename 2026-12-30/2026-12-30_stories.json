@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-30_stories",
+  "lang": "es",
+  "stories": [
+    {"type": "promo", "bg": "crema", "kicker": "NUEVO CARRUSEL",
+     "title": "El puzle\nde Aronson", "title_size": 100,
+     "image": "2026-12-30_post_puzzle-aronson_1.jpg", "image_w": 560, "badge": "LO TIENES EN EL PERFIL"},
+    {"type": "tip", "bg": "blau", "kicker": "IDEA RÁPIDA",
+     "title": "Reunión de\nexpertos", "title_size": 110,
+     "body": "Antes de explicar su parte al grupo, cada alumno la ensaya con los que tienen la misma. Así nadie llega solo ni en blanco.",
+     "avatar": "IMG_5179", "avatar_h": 620},
+    {"type": "question", "bg": "crema", "kicker": "TE PREGUNTO",
+     "title": "¿Qué tema\npartirías en\n4 piezas?", "title_size": 96,
+     "body": "¿Animales, planetas, un cuento…? Respóndeme por mensaje: ¡quiero coger ideas!",
+     "avatar": "IMG_5094", "avatar_h": 620}
+  ]
+}
