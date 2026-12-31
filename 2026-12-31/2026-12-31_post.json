@@ -1,0 +1,25 @@
+{
+ "slug": "2026-12-31_post_calendari-nou",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "verd", "kicker": "IDEES D'AULA",
+   "title": "Calendari\nnou a l'aula:\n4 idees",
+   "subtitle": "Molt més que\ndir quin dia\nés avui.",
+   "avatar": "IMG_5176", "avatar_h": 700, "title_size": 104},
+  {"type": "tips", "bg": "crema", "title": "Un full ple de mates",
+   "items": [
+    {"title": "La suma en creu", "body": "Encercleu quatre dies en quadrat: 12, 13, 19 i 20. Sumeu-los en creu:\n12 + 20 i 13 + 19.\nPassa sempre? Per què?", "color": "vermell"},
+    {"title": "Quants dies falten?", "body": "Trieu una data: un aniversari, una sortida, la primavera. Compteu-ho en dies i, després, en setmanes.", "color": "blau"}
+   ]},
+  {"type": "tips", "bg": "blau", "title": "Un any per observar",
+   "items": [
+    {"title": "Una foto cada mes", "num": "3", "body": "El mateix arbre, des del mateix lloc, un cop al mes. Al juny, poseu les fotos en fila i expliqueu què ha canviat.", "color": "verd"},
+    {"title": "El calendari de tots", "num": "4", "body": "Cada mes, un grup el decora i hi apunta aniversaris, sortides i festes, també les de cada família.", "color": "vermell"}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Penja'l\non hi arribin",
+   "lines": ["Un calendari per tocar, encerclar i escriure-hi. Que sigui seu.",
+    "Guarda't el post per a la tornada.",
+    "Tu com el fas servir a classe? Explica-m'ho!"],
+   "avatar": "IMG_5179", "avatar_h": 600}
+ ]
+}

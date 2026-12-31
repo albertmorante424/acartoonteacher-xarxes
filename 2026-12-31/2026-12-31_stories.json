@@ -1,0 +1,14 @@
+{
+ "slug": "2026-12-31_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL", "title": "Calendari nou\na l'aula", "title_size": 100,
+   "image": "2026-12-31_post_calendari-nou_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "blau", "kicker": "IDEA RÀPIDA", "title": "La suma\nen creu", "title_size": 110,
+   "body": "Encercleu quatre dies\nen quadrat i sumeu-los en creu:\n12 + 20 i 13 + 19.\nDona el mateix! Per què?",
+   "avatar": "IMG_5093", "avatar_h": 620},
+  {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO", "title": "Què hi ha\nal calendari\nde la teva aula?", "title_size": 88,
+   "body": "Respon-me per missatge:\naniversaris, sortides, el temps…\nQui l'omple, tu o ells?",
+   "avatar": "IMG_5094", "avatar_h": 620}
+ ]
+}
