@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-01_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "crema", "kicker": "NOU CARRUSEL",
+   "title": "Buscar bé\na internet", "title_size": 100,
+   "image": "2027-01-01_post_buscar-a-internet_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "verd", "kicker": "IDEA RÀPIDA",
+   "title": "Mira'n tres", "title_size": 108,
+   "body": "Abans de clicar, llegiu tres resultats del cercador i trieu quin obriu. I el més important: digueu per què.",
+   "avatar": "IMG_5093", "avatar_h": 640},
+  {"type": "question", "bg": "blau", "kicker": "ET PREGUNTO",
+   "title": "On busquen\ninformació\nels teus\nalumnes?", "title_size": 92,
+   "body": "Respon-me per missatge: al cercador, a la biblioteca, en vídeos… m'encanta saber-ho.",
+   "avatar": "IMG_5091", "avatar_h": 620}
+ ]
+}

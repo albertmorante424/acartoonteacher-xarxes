@@ -1,0 +1,35 @@
+{
+ "slug": "2027-01-01_post_buscar-a-internet",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "blau", "kicker": "TECNOLOGIA EDUCATIVA",
+   "title": "Buscar bé\na internet:\n4 passos",
+   "subtitle": "Buscar també\ns'ensenya.",
+   "avatar": "IMG_5094", "avatar_h": 640, "title_size": 108},
+  {"type": "tips", "bg": "crema", "title": "Abans de clicar",
+   "items": [
+    {"title": "Tria les paraules",
+     "body": "Què volem saber? Escriviu la pregunta i subratlleu-ne les 2 o 3 paraules clau. Aquestes són les que van al cercador.",
+     "color": "vermell"},
+    {"title": "Mira'n tres",
+     "body": "El primer resultat no sempre és el millor: pot ser un anunci. Llegiu-ne tres i trieu quin obriu, i per què.",
+     "color": "verd"}
+   ]},
+  {"type": "tips", "bg": "verd", "title": "Abans de creure-s'ho",
+   "items": [
+    {"title": "Qui ho diu?", "num": "3",
+     "body": "Busqueu qui ha fet la pàgina, de quan és i què vol: informar, opinar o vendre?",
+     "color": "blau"},
+    {"title": "Compara-ho", "num": "4",
+     "body": "Busqueu la mateixa dada en una segona pàgina o en un llibre. Si no coincideix, toca investigar més.",
+     "color": "vermell"}
+   ]},
+  {"type": "cta", "bg": "crema", "title": "Primer dubtar,\ndesprés creure",
+   "lines": [
+    "Prova-ho amb una sola pregunta per a tota la classe.",
+    "Guarda't el post per al pròxim projecte.",
+    "Com els ensenyes a buscar, tu? Explica-m'ho als comentaris!"
+   ],
+   "avatar": "IMG_5179", "avatar_h": 580}
+ ]
+}
