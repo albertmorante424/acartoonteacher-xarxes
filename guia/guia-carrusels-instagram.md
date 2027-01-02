@@ -80,3 +80,4 @@ Regles fixes per a tots els carrusels d'Instagram a partir del 22/10/2026.
 - El puzle de Aronson en 4 pasos (30/12/2026, castellà): portada vermella, 4 fotos. Seqüència: Vermell · Crema · Verd · Crema. Avatars: 5093, 5102. (NO publicat automàticament: connector sense sessió.)
 - Calendari nou a l'aula: 4 idees (31/12/2026): portada verda, 4 fotos. Seqüència: Verd · Crema · Blau · Crema. Avatars: 5176, 5179. (NO publicat automàticament: connector sense sessió.)
 - Buscar bé a internet: 4 passos (01/01/2027): portada blava, 4 fotos. Seqüència: Blau · Crema · Verd · Crema. Avatars: 5094, 5179. (NO publicat automàticament: connector sense sessió.)
+- Paraules noves: 4 idees (02/01/2027): portada crema, 4 fotos. Seqüència: Crema · Blau · Crema · Verd. Avatars: 5176, 5102. (NO publicat automàticament: connector sense sessió.)

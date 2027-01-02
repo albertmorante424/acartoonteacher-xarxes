@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-02_stories",
+ "lang": "ca",
+ "stories": [
+  {"type": "promo", "bg": "blau", "kicker": "NOU CARRUSEL",
+   "title": "Paraules noves:\n4 idees", "title_size": 92,
+   "image": "2027-01-02_post_paraules-noves_1.jpg", "image_w": 600, "badge": "EL TENS AL PERFIL"},
+  {"type": "tip", "bg": "crema", "kicker": "IDEA RÀPIDA",
+   "title": "La paraula\ndel dia", "title_size": 108,
+   "body": "Trieu una paraula nova al matí. El repte: dir-la tres cops abans de plegar, en frases amb sentit.",
+   "avatar": "IMG_5093", "avatar_h": 640},
+  {"type": "question", "bg": "verd", "kicker": "ET PREGUNTO",
+   "title": "Com treballes\nel vocabulari\na classe?", "title_size": 92,
+   "body": "Respon-me per missatge: amb contes, amb jocs, amb un mural… m'encanta saber-ho.",
+   "avatar": "IMG_5091", "avatar_h": 640}
+ ]
+}

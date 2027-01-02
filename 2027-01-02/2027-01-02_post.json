@@ -1,0 +1,25 @@
+{
+ "slug": "2027-01-02_post_paraules-noves",
+ "lang": "ca",
+ "carousel": [
+  {"type": "cover", "bg": "crema", "kicker": "IDEES D'AULA",
+   "title": "Paraules\nnoves:\n4 idees",
+   "subtitle": "Perquè no\ns'oblidin\nl'endemà.",
+   "avatar": "IMG_5176", "avatar_h": 650, "title_size": 116},
+  {"type": "tips", "bg": "blau", "title": "Entendre la paraula",
+   "items": [
+    {"title": "Amb paraules teves", "body": "Llegiu la definició, tanqueu el diccionari i expliqueu la paraula a la parella amb un exemple propi.", "color": "vermell"},
+    {"title": "Mural de paraules", "body": "Cada paraula nova, una fitxa: la paraula, un dibuix i una frase. Pengeu-la on tothom la vegi.", "color": "verd"}
+   ]},
+  {"type": "tips", "bg": "crema", "title": "Fer-la servir",
+   "items": [
+    {"title": "La paraula del dia", "num": "3", "body": "Trieu-ne una al matí. El repte: dir-la tres cops abans de plegar, en frases que tinguin sentit.", "color": "blau"},
+    {"title": "Caça la paraula", "num": "4", "body": "Qui la trobi en un conte, en un cartell o en una conversa, ho explica i posa un gomet a la fitxa.", "color": "vermell"}
+   ]},
+  {"type": "cta", "bg": "verd", "title": "Poques, però\nben apreses",
+   "lines": ["Comença amb una paraula del conte que llegiu ara.",
+    "Guarda't el post per a la tornada.",
+    "Quina paraula els fa més gràcia? Explica-m'ho als comentaris!"],
+   "avatar": "IMG_5102", "avatar_h": 550}
+ ]
+}
